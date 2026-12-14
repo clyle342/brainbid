@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Vite and test caches
+.vite/
+
+# Environment variables
+.env
+.env.*
+
+# Build output
+dist/
+build/
+
