@@ -155,7 +155,7 @@ The game engine is built tests first. The tests cover scoring, the 15-second tim
 - [ ] Playtesting
 - [ ] Deployment
 
-The detailed plan, game rules, and decision log live in [PLAN.md](PLAN.md).
+The detailed plan, game rules, and decision log live in [[PLAN.md](https://github.com/clyle342/brainbid/blob/9c89c012d3a7d2182f10ba6393fb1dd311006b16/plan.md)](PLAN.md).
 
 ## Questions and content
 
