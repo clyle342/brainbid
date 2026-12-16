@@ -43,5 +43,75 @@
         "wrong": ["Ag", "Gd", "Pb"],
         "source_url": null,
         "source_licence": "original"
+    },
+    {
+    "topic": "Science",
+        "difficulty": "Hard",
+        "prompt": "What is the powerhouse of the cell?",
+        "correct": "Mitochondria",
+        "wrong": ["Nucleus", "Ribosome", "Endoplasmic Reticulum"],
+        "source_url": null,
+        "source_licence": "original"
+    },
+    {
+        "topic": "History",
+        "difficulty": "Easy",
+        "prompt": "In which year did the Titanic sink?",
+        "correct": "1912",
+        "wrong": ["1905", "1920", "1910"],
+        "source_url": null,
+        "source_licence": "original"
+    },
+    {
+        "topic": "History",
+        "difficulty": "Medium",
+        "prompt": "Who was the first President of the United States?",
+        "correct": "George Washington",
+        "wrong": ["John Adams", "Thomas Jefferson", "James Madison"],
+        "source_url": null,
+        "source_licence": "original"
+    },
+{
+    "topic": "History",
+        "difficulty": "Hard",
+        "prompt": "Which ancient civilization built the Machu Picchu?",
+        "correct": "Inca",
+        "wrong": ["Maya", "Aztec", "Olmec"],
+        "source_url": null,
+        "source_licence": "original"
+},
+{"topic": "Literature",
+        "difficulty": "Easy",
+        "prompt": "Who wrote 'Romeo and Juliet'?",
+        "correct": "William Shakespeare",
+        "wrong": ["Charles Dickens", "Jane Austen", "Mark Twain"],
+        "source_url": null,
+        "source_licence": "original"
+    },
+{
+    "topic": "Music",
+        "difficulty": "Medium",
+        "prompt": "Which composer is known for the 'Fifth Symphony'?",
+        "correct": "Ludwig van Beethoven",
+        "wrong": ["Wolfgang Amadeus Mozart", "Johann Sebastian Bach", "Franz Schubert"],
+        "source_url": null,
+        "source_licence": "original"
+},
+{
+    "topic": "Music",
+        "difficulty": "Hard",
+        "prompt": "Which band released the album 'Dark Side of the Moon'?",
+        "correct": "Pink Floyd",
+        "wrong": ["The Beatles", "Led Zeppelin", "Queen"],
+        "source_url": null,
+        "source_licence": "original"
+},
+{"topic": "Music",
+        "difficulty": "Easy",
+        "prompt": "Which musical instrument has keys, pedals, and strings?",
+        "correct": "Piano",
+        "wrong": ["Guitar", "Violin", "Flute"],
+        "source_url": null,
+        "source_licence": "original"
     }
 ]
