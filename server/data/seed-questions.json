@@ -10,7 +10,7 @@
     },
     {
         "topic": "Geography",
-        "difficulty": "medium",
+        "difficulty": "Medium",
         "prompt": "Which river is the longest in Africa?",
         "correct": "Nile River",
         "wrong": ["Congo River", "Niger River", "Zambezi River"],
@@ -113,5 +113,32 @@
         "wrong": ["Guitar", "Violin", "Flute"],
         "source_url": null,
         "source_licence": "original"
-    }
+    },
+{
+    "topic": "Sports",
+        "difficulty": "Medium",
+        "prompt": "Which country won the FIFA World Cup in 2018?",
+        "correct": "France",
+        "wrong": ["Croatia", "Brazil", "Germany"],
+        "source_url": null,
+        "source_licence": "original"
+},
+{
+    "topic": "Sports",
+        "difficulty": "Hard",
+        "prompt": "In which sport would you perform a 'slam dunk'?",
+        "correct": "Basketball",
+        "wrong": ["Volleyball", "Tennis", "Soccer"],
+        "source_url": null,
+        "source_licence": "original"
+},
+{
+    "topic": "Technology",
+        "difficulty": "Medium",
+        "prompt": "What does 'HTTP' stand for?",
+        "correct": "HyperText Transfer Protocol",
+        "wrong": ["HyperText Transmission Protocol", "High Transfer Text Protocol", "Hyperlink Transfer Protocol"],
+        "source_url": null,
+        "source_licence": "original"
+}
 ]

@@ -49,7 +49,7 @@ describe("validateSeedQuestions: rejecting bad questions", () => {
     });
 
     it ('rejects a missing topic', () => {
-        expect(errorsFor({...good(), topic: undefined})).toContain("Topic is required");
+        expect(errorsFor({...good(), topic: undefined})).toEqual(["Topic is required"]);
     });
 
     it ('rejects a missing difficulty', () => {
