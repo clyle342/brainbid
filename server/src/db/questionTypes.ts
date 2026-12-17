@@ -1,9 +1,9 @@
 // The shapes a question takes as it travels though the system. These are used to type-check the question data at various stages of processing.
 
-export type Difficulty = 'Easy' | 'Medium' | 'Hard';
-export const DIFFICULTIES: Difficulty[] = ['Easy', 'Medium', 'Hard'];
+export type Difficulty = 'easy' | 'medium' | 'hard';
+export const DIFFICULTIES: Difficulty[] = ['easy', 'medium', 'hard'];
 
-export type Questionstatus = 'staging' | 'live' | 'retired';
+export type QuestionStatus = 'staging' | 'live' | 'retired';
 
 //shape 1: how a question looks in the handwritten JSON file that is used to seed the database
 export interface SeedQuestion {
@@ -13,11 +13,11 @@ export interface SeedQuestion {
   correct: string;
   wrong: [string, string, string]; //3 wrong answers
   source_url: string | null;
-  source_licence: string;
+  source_license: string;
 }
 
 //shape 2: how a question looks in the database
-export interface DbQuestion {
+export interface QuestionRow {
   id: number;
   topic: string;
   difficulty: Difficulty;
@@ -27,8 +27,8 @@ export interface DbQuestion {
   wrong2: string;
   wrong3: string;
   source_url: string | null;
-  source_licence: string;
-  status: Questionstatus;
+  source_license: string;
+  status: QuestionStatus;
   times_shown: number;
   times_correct: number;
 }

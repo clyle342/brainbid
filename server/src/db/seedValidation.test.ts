@@ -75,3 +75,27 @@ it('reports every problem at once, not just the first one', () => {
     const errors = errorsFor({ ...good(), topic: '', difficulty: 'nope', correct: '' });
     expect(errors).toHaveLength(3);
 });
+
+it('rejects extra spaces around the topic, and the correct answer are trimmed, and returned question has trimmed values', () => {
+    const result = validateSeedQuestion({...good(), topic: '  Geography  ', correct: '  Paris  '});
+    expect(result.ok).toBe(true);
+    if (!result.ok) {
+        throw new Error(result.errors.join(', '));
+    }
+    expect(result.question.topic).toBe('Geography');
+    expect(result.question.correct).toBe('Paris');
+});
+
+it ('rejects a wrong difficulty', () => {
+    expect(errorsFor({...good(), difficulty: 'impossible'})).toEqual(["Difficulty must be easy, medium, or hard"]);
+});
+
+it ('rejects a wrong list with only two answers, one with four answers, and one with a plain string instead of a list', () => {
+    expect(errorsFor({...good(), wrong: ['London', 'Berlin']})).toEqual(["Wrong must be a list of exactly 3 answers"]);
+    expect(errorsFor({...good(), wrong: ['London', 'Berlin', 'Madrid', 'Rome']})).toEqual(["Wrong must be a list of exactly 3 answers"]);
+    expect(errorsFor({...good(), wrong: 'London'})).toEqual(["Wrong must be a list of exactly 3 answers"]);
+});
+
+it ('rejects a missing source_licence', () => {
+    expect(errorsFor({...good(), source_licence: undefined})).toEqual(["Source licence is required"]);
+});
