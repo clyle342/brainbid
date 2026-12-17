@@ -8,9 +8,7 @@ const good = () => (
     difficulty: "Easy",
     prompt: "What is the capital of France?",
     correct: "Paris",
-    wrong1: "London",
-    wrong2: "Berlin",
-    wrong3: "Madrid",
+    wrong: ["London", "Berlin", "Madrid"],
     source_url: null,
     source_licence: "original"
   });
@@ -23,8 +21,13 @@ const good = () => (
 describe("validateSeedQuestions: accepting good questions", () => {
   it("accepts a valid question", () => {
     const result = validateSeedQuestion({...good(), topic: "Geography", correct: "Paris"});
-    expect(result.question.topic).toBe("Geography");
-    expect(result.question.correct).toBe("Paris");
+    expect(result).toMatchObject({
+      ok: true,
+      question: {
+        topic: "Geography",
+        correct: "Paris"
+      }
+    });
   });
 });
 
@@ -40,35 +43,35 @@ it('does not change the object it was given', () => {
 
 describe("validateSeedQuestions: rejecting bad questions", () => {
     it ('rejects things that are not objects', () => {
-        expect(errorsFor(null)).toContain("Question must be an object");
-        expect(errorsFor('hello')).toEqual(["Question must be an object"]);
-        expect(errorsFor(42)).toEqual(["Question must be an object"]);
+        expect(errorsFor(null)).toContain("a question must be an object");
+        expect(errorsFor('hello')).toEqual(["a question must be an object"]);
+        expect(errorsFor(42)).toEqual(["a question must be an object"]);
     });
 
     it ('rejects a missing topic', () => {
-        expect(errorsFor({...good(), topic: undefined})).toContain("Missing required property: topic");
+        expect(errorsFor({...good(), topic: undefined})).toContain("Topic is required");
     });
 
     it ('rejects a missing difficulty', () => {
-        expect(errorsFor({...good(), difficulty: 'impossible'})).toEqual(["Difficulty must be one of: Easy, Medium, Hard"]);
+        expect(errorsFor({...good(), difficulty: 'impossible'})).toEqual(["Difficulty must be easy, medium, or hard"]);
     });
 });
 
 it ('rejects a prompt that is too short or too long', () => {
-    expect(errorsFor({...good(), prompt: 'Why?'})).toContain("Prompt must be between 10 characters");
-    expect(errorsFor({...good(), prompt: 'x'.repeat(301)})).toContain("Prompt must be between 10 to 300 characters");
+    expect(errorsFor({...good(), prompt: 'Why?'})).toContain("Prompt must be at least 10 characters");
+    expect(errorsFor({...good(), prompt: 'x'.repeat(301)})).toContain("Prompt must be at most 300 characters");
 } )
 it('rejects an empty wrong answer', () => {
-    expect(errorsFor({...good(), wrong: ['London', 'Berlin', 'Madrid']})).toEqual(["Wrong answer 2 is required"]);
+    expect(errorsFor({...good(), wrong: ['London', '', 'Madrid']})).toEqual(["Wrong answer 2 is required"]);
 });
 
 it ('rejects duplicate answers, ignoring case', () => {
-    expect(errorsFor({...good(),  wrong: ['London', 'paris', 'Madrid']})).toEqual(["The four answers must be unique (case-insensitive)"]);
+    expect(errorsFor({...good(),  wrong: ['London', 'paris', 'Madrid']})).toEqual(["All four answers must be different"]);
 });
-it ('rejects a source_url that is not a web address"', () => {
-    expect(errorsFor({...good(), source_url: "Wikipedia"})).toEqual(["source_url must start with 'http://' or 'https://'"]);
+it ('rejects a source_url that is not a web address', () => {
+    expect(errorsFor({...good(), source_url: "Wikipedia"})).toEqual(["Source URL must be a valid URL starting with http:// or https://"]);
 });
-it('reports very problem at once, not just the first one', () => {
+it('reports every problem at once, not just the first one', () => {
     const errors = errorsFor({ ...good(), topic: '', difficulty: 'nope', correct: '' });
     expect(errors).toHaveLength(3);
 });
