@@ -43,9 +43,10 @@ export function validateSeedQuestion(raw: unknown): ValidationResult {
     const topic = cleanText(item.topic, 'Topic', errors, {max: 40});
     const prompt = cleanText(item.prompt, 'Prompt', errors, {min: 10, max: 300});
     const correct = cleanText(item.correct, 'Correct answer', errors, {max: 100});
-    const licence = cleanText(item.source_licence, 'Source licence', errors, {max: 100});
+    const license = cleanText(item.source_license, 'Source license', errors, {max: 100});
 
-    const difficulty = DIFFICULTIES.find((d) => d === item.difficulty);
+   const rawDifficulty = typeof item.difficulty === 'string' ? item.difficulty.trim().toLowerCase() : '';
+   const difficulty = DIFFICULTIES.find((d) => d === rawDifficulty);
     if (difficulty === undefined) {
         errors.push('Difficulty must be easy, medium, or hard');
     }
@@ -93,7 +94,7 @@ export function validateSeedQuestion(raw: unknown): ValidationResult {
             correct,
             wrong,
             source_url: source_url,
-            source_licence: licence
+            source_license: license
         }
     };
 }

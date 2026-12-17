@@ -4,13 +4,13 @@ import {validateSeedQuestion} from "./seedValidation";
 //Example quiz questions
 const good = () => (
   {
-    topic: "Goegraphy",
-    difficulty: "Easy",
+    topic: "Geography",
+    difficulty: "easy",
     prompt: "What is the capital of France?",
     correct: "Paris",
     wrong: ["London", "Berlin", "Madrid"],
     source_url: null,
-    source_licence: "original"
+    source_license: "original"
   });
 
   //runs the validator and returns just the list of error messages 
@@ -29,6 +29,13 @@ describe("validateSeedQuestions: accepting good questions", () => {
       }
     });
   });
+  it('returns the difficulty in lower case', () => {
+    const result = validateSeedQuestion({...good(), difficulty: 'Easy'});
+    if (!result.ok) {
+        throw new Error(result.errors.join(', '));
+    }
+    expect(result.question.difficulty).toBe('easy');
+});
 });
 
 it('accepts a source_url that starts with "http://"', () => {
@@ -53,11 +60,9 @@ describe("validateSeedQuestions: rejecting bad questions", () => {
     });
 
     it ('rejects a missing difficulty', () => {
-        expect(errorsFor({...good(), difficulty: 'impossible'})).toEqual(["Difficulty must be easy, medium, or hard"]);
+        expect(errorsFor({...good(), difficulty: 'underfined'})).toEqual(["Difficulty must be easy, medium, or hard"]);
     });
-});
-
-it ('rejects a prompt that is too short or too long', () => {
+    it ('rejects a prompt that is too short or too long', () => {
     expect(errorsFor({...good(), prompt: 'Why?'})).toContain("Prompt must be at least 10 characters");
     expect(errorsFor({...good(), prompt: 'x'.repeat(301)})).toContain("Prompt must be at most 300 characters");
 } )
@@ -76,7 +81,7 @@ it('reports every problem at once, not just the first one', () => {
     expect(errors).toHaveLength(3);
 });
 
-it('rejects extra spaces around the topic, and the correct answer are trimmed, and returned question has trimmed values', () => {
+it('trims extra spaces from the topic and the correct answer', () => {
     const result = validateSeedQuestion({...good(), topic: '  Geography  ', correct: '  Paris  '});
     expect(result.ok).toBe(true);
     if (!result.ok) {
@@ -96,6 +101,8 @@ it ('rejects a wrong list with only two answers, one with four answers, and one 
     expect(errorsFor({...good(), wrong: 'London'})).toEqual(["Wrong must be a list of exactly 3 answers"]);
 });
 
-it ('rejects a missing source_licence', () => {
-    expect(errorsFor({...good(), source_licence: undefined})).toEqual(["Source licence is required"]);
+it ('rejects a missing source_license', () => {
+    expect(errorsFor({...good(), source_license: undefined})).toEqual(["Source license is required"]);
 });
+});
+

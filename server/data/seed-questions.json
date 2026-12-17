@@ -6,7 +6,7 @@
         "correct": "Nairobi",
         "wrong": ["Mombasa", "Kisumu", "Nakuru"],
         "source_url": null,
-        "source_licence": "original"
+        "source_license": "original"
     },
     {
         "topic": "Geography",
@@ -15,7 +15,7 @@
         "correct": "Nile River",
         "wrong": ["Congo River", "Niger River", "Zambezi River"],
         "source_url": null,
-        "source_licence": "original"
+        "source_license": "original"
     },
     {
         "topic": "Geography",
@@ -24,7 +24,7 @@
         "correct": "Mount Kilimanjaro",
         "wrong": ["Mount Kenya", "Mount Elgon", "Mount Meru"],
         "source_url": null,
-        "source_licence": "original"
+        "source_license": "original"
     },
     {
         "topic": "Science",
@@ -33,7 +33,7 @@
         "correct": "Carbon Dioxide",
         "wrong": ["Oxygen", "Nitrogen", "Hydrogen"],
         "source_url": null,
-        "source_licence": "original"
+        "source_license": "original"
     },
     {
         "topic": "Science",
@@ -42,7 +42,7 @@
         "correct": "Au",
         "wrong": ["Ag", "Gd", "Pb"],
         "source_url": null,
-        "source_licence": "original"
+        "source_license": "original"
     },
     {
     "topic": "Science",
@@ -51,7 +51,7 @@
         "correct": "Mitochondria",
         "wrong": ["Nucleus", "Ribosome", "Endoplasmic Reticulum"],
         "source_url": null,
-        "source_licence": "original"
+        "source_license": "original"
     },
     {
         "topic": "History",
@@ -60,7 +60,7 @@
         "correct": "1912",
         "wrong": ["1905", "1920", "1910"],
         "source_url": null,
-        "source_licence": "original"
+        "source_license": "original"
     },
     {
         "topic": "History",
@@ -69,7 +69,7 @@
         "correct": "George Washington",
         "wrong": ["John Adams", "Thomas Jefferson", "James Madison"],
         "source_url": null,
-        "source_licence": "original"
+        "source_license": "original"
     },
 {
     "topic": "History",
@@ -78,7 +78,7 @@
         "correct": "Inca",
         "wrong": ["Maya", "Aztec", "Olmec"],
         "source_url": null,
-        "source_licence": "original"
+        "source_license": "original"
 },
 {"topic": "Literature",
         "difficulty": "Easy",
@@ -86,16 +86,16 @@
         "correct": "William Shakespeare",
         "wrong": ["Charles Dickens", "Jane Austen", "Mark Twain"],
         "source_url": null,
-        "source_licence": "original"
+        "source_license": "original"
     },
 {
     "topic": "Music",
         "difficulty": "Medium",
-        "prompt": "Which composer is known for the 'Fifth Symphony'?",
+        "prompt": "Which composer wrote Symphony No. 5 in C minor, Op. 67?",
         "correct": "Ludwig van Beethoven",
         "wrong": ["Wolfgang Amadeus Mozart", "Johann Sebastian Bach", "Franz Schubert"],
         "source_url": null,
-        "source_licence": "original"
+        "source_license": "original"
 },
 {
     "topic": "Music",
@@ -104,7 +104,7 @@
         "correct": "Pink Floyd",
         "wrong": ["The Beatles", "Led Zeppelin", "Queen"],
         "source_url": null,
-        "source_licence": "original"
+        "source_license": "original"
 },
 {"topic": "Music",
         "difficulty": "Easy",
@@ -112,7 +112,7 @@
         "correct": "Piano",
         "wrong": ["Guitar", "Violin", "Flute"],
         "source_url": null,
-        "source_licence": "original"
+        "source_license": "original"
     },
 {
     "topic": "Sports",
@@ -121,7 +121,7 @@
         "correct": "France",
         "wrong": ["Croatia", "Brazil", "Germany"],
         "source_url": null,
-        "source_licence": "original"
+        "source_license": "original"
 },
 {
     "topic": "Sports",
@@ -130,7 +130,7 @@
         "correct": "Basketball",
         "wrong": ["Volleyball", "Tennis", "Soccer"],
         "source_url": null,
-        "source_licence": "original"
+        "source_license": "original"
 },
 {
     "topic": "Technology",
@@ -139,6 +139,6 @@
         "correct": "HyperText Transfer Protocol",
         "wrong": ["HyperText Transmission Protocol", "High Transfer Text Protocol", "Hyperlink Transfer Protocol"],
         "source_url": null,
-        "source_licence": "original"
+        "source_license": "original"
 }
 ]
