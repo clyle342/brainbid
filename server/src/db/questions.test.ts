@@ -1,6 +1,6 @@
 import {describe, it, expect } from 'vitest'
 import { openDatabase } from './database';
-import {countByTopic, getQuestionByID, getQuestions, insertQuestions, setStatus} from './questions';
+import {countByTopic, getQuestionById, getQuestions, insertQuestions, setStatus} from './questions';
 import type { SeedQuestion } from './questionTypes';
 
 //builds a valid seed quizes
@@ -48,10 +48,10 @@ it('skips a question whose prompt already exists', () => {
 
 it ('keeps the source url and lisense', ()=> {
     const db =openDatabase();
-    insertQuestions(db, [sample({source_url: 'https://examples.com/kenya', source_license: 'CC BY-SA 4.0'})]);
+    insertQuestions(db, [sample({source_url: 'https://example.com/kenya', source_license: 'CC BY-SA 4.0'})]);
     const row = getQuestions (db, {status: 'staging'})[0];
     expect(row?.source_url).toBe('https://example.com/kenya');
-    expect(row?.source_lisense).toBe ( 'CC BY-SA 4.0');
+    expect(row?.source_license).toBe ( 'CC BY-SA 4.0');
 });
 
 describe('getQuestions', () => {
@@ -98,12 +98,12 @@ describe('getQuestionById', () => {
     const db = openDatabase();
     insertQuestions(db, [sample()], 'live');
     const first = getQuestions(db, { status: 'live' })[0];
-    expect(getQuestionByID(db, first?.id ?? -1)?.prompt).toBe('What is the capital city of Kenya?');
+    expect(getQuestionById(db, first?.id ?? -1)?.prompt).toBe('What is the capital city of Kenya?');
   });
 
   it('returns undefined when there is no such question', () => {
     const db = openDatabase();
-    expect(getQuestionByID(db, 12345)).toBeUndefined();
+    expect(getQuestionById(db, 12345)).toBeUndefined();
   });
 });
 

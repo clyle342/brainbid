@@ -21,7 +21,7 @@ CREATE TABLE IF NOT EXISTS reports (
 id INTEGER PRIMARY KEY,
 question_id INTEGER NOT NULL REFERENCES questions(id),
 reason TEXT,
-created_at TEXT NOT NULL CURRENT_TIMESTAMP
+created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
 
 CREATE INDEX IF NOT EXISTS idx_questions_status_topic ON questions (status, topic);

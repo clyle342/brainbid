@@ -26,7 +26,8 @@ const insertRaw =(db: Db, overrides: Record<string, string> = {}) => {
 describe ('database layout', () => {
     it ('creates the questions and reports table', () => {
         const db = openDatabase();
-        const tables = db.prepare("SELECT name FROM sqlite_master WHERE type='table'").all() as {name: string}[];
+        const tables = db.prepare(
+            "SELECT name FROM sqlite_master WHERE type='table'").all() as {name: string}[];
         const names = tables.map((table) => table.name);
         expect(names).toContain('questions');
         expect(names).toContain('reports');
@@ -36,16 +37,18 @@ describe ('database layout', () => {
 it ('gives new questions the staging status and zero counters by default', () => {
     const db = openDatabase();
     insertRaw(db);
-    const row = db.prepare ('SELECT status, time_shown, times_correct FROM questions').get() as 
-    {
-    status: string;
-    time_shown: number;
-     times_correct: number;
-    };
+   const row = db.prepare(
+  'SELECT status, times_shown, times_correct FROM questions'
+).get() as {
+  status: string;
+  times_shown: number;
+  times_correct: number;
+};
+
 expect(row.status).toBe('staging');
-expect(row.time_shown).toBe(0);
+expect(row.times_shown).toBe(0);
 expect(row.times_correct).toBe(0);
-});
+}); 
 
 it ('refuses a difficulty that is not easy, medium, or hard', () => {
     const db = openDatabase();
