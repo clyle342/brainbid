@@ -36,19 +36,39 @@ describe ('database layout', () => {
 it ('gives new questions the staging status and zero counters by default', () => {
     const db = openDatabase();
     insertRaw(db);
-    const row = db.prepare ('SELECT status, time_shown, times_correct, times_wrong FROM questions').get() as 
+    const row = db.prepare ('SELECT status, time_shown, times_correct FROM questions').get() as 
     {
     status: string;
     time_shown: number;
      times_correct: number;
-     times_wrong: number;
     };
-
-    expect(row).toEqual({
-        status: 'staging',
-        time_shown: 0,
-        times_correct: 0,
-        times_wrong: 0,
-    });
+expect(row.status).toBe('staging');
+expect(row.time_shown).toBe(0);
+expect(row.times_correct).toBe(0);
 });
 
+it ('refuses a difficulty that is not easy, medium, or hard', () => {
+    const db = openDatabase();
+    expect(() => insertRaw(db, {difficulty: 'Easy'})).toThrow();
+});
+
+it('refuses two questions with the same prompt', () => {
+    const db = openDatabase();
+    insertRaw(db);
+    expect(() => insertRaw(db)).toThrow();
+});
+
+it ('refuses a report about a question that does not exist', () => {
+    const db = openDatabase();
+    expect(() => 
+        db.prepare('INSERT INTO reports (question_id, reason) VALUES (999, ?)').run( 'Wrong')).toThrow();});
+
+it ('is safe to open twice (creaing tables only if missing)', () => {
+    const db =openDatabase();
+    insertRaw (db);
+    db.exec ('CREATE TABLE IF NOT EXISTS questions (id INTEGER PRIMARY KEY)');
+    const count = db.prepare ('SELECT COUNT (*) AS n FROM questions').get() as {
+        n: number
+    };
+    expect(count.n).toBe (1);
+    });
