@@ -13,7 +13,7 @@ export function insertQuestions (
     status: QuestionStatus = "staging",
 ): InsertSummary {
     const insert = db.prepare(
-        `INSERT INTO questions
+        `INSERT OR IGNORE INTO questions
         (topic, difficulty, prompt, correct, wrong1, wrong2, wrong3, source_url, source_license, status)
         VALUES
         (@topic, @difficulty, @prompt, @correct, @wrong1, @wrong2, @wrong3, @source_url, @source_license, @status)`,

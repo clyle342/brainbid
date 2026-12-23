@@ -40,10 +40,11 @@ it('can save questions straight as live', () =>{
 });
 
 it('skips a question whose prompt already exists', () => {
-    const db =openDatabase ();
-    insertQuestions(db, [sample()], 'live');
-    expect(getQuestions(db, {status: 'live'})). toHaveLength(1);
-    expect(getQuestions(db, {status: 'staging'})).toHaveLength(0);
+  const db = openDatabase();
+  insertQuestions(db, [sample()]);
+  const again = insertQuestions(db, [sample(), science()]);
+  expect(again).toEqual({ inserted: 1, skippedDuplicates: 1 });
+  expect(getQuestions(db, { status: 'staging' })).toHaveLength(2);
 });
 
 it ('keeps the source url and lisense', ()=> {
