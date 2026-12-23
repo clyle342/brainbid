@@ -320,5 +320,455 @@
         "wrong": ["HTML", "SQL", "Python"],
         "source_url": null,
         "source_license": "original"
+    },
+    {
+        "topic": "Mythology",
+        "difficulty": "Easy",
+        "prompt": "In Greek mythology, who is the god of the sea?",
+        "correct": "Poseidon",
+        "wrong": ["Zeus", "Hades", "Apollo"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Mythology",
+        "difficulty": "Medium",
+        "prompt": "What is the name of the hammer wielded by the Norse god Thor?",
+        "correct": "Mjolnir",
+        "wrong": ["Gungnir", "Stormbreaker", "Excalibur"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Mythology",
+        "difficulty": "Hard",
+        "prompt": "In Egyptian mythology, which god has the head of a jackal?",
+        "correct": "Anubis",
+        "wrong": ["Horus", "Set", "Thoth"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Food & Drink",
+        "difficulty": "Easy",
+        "prompt": "What is the main ingredient in traditional guacamole?",
+        "correct": "Avocado",
+        "wrong": ["Tomato", "Lime", "Cucumber"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Food & Drink",
+        "difficulty": "Medium",
+        "prompt": "Which country is the origin of the dish 'paella'?",
+        "correct": "Spain",
+        "wrong": ["Italy", "Portugal", "Mexico"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Food & Drink",
+        "difficulty": "Hard",
+        "prompt": "Which spice is derived from the dried stigmas of a crocus flower and is the most expensive by weight?",
+        "correct": "Saffron",
+        "wrong": ["Cardamom", "Vanilla", "Turmeric"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Astronomy",
+        "difficulty": "Easy",
+        "prompt": "Which galaxy is Earth located in?",
+        "correct": "Milky Way",
+        "wrong": ["Andromeda", "Triangulum", "Whirlpool"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Astronomy",
+        "difficulty": "Medium",
+        "prompt": "Which planet in our solar system has the most prominent ring system?",
+        "correct": "Saturn",
+        "wrong": ["Jupiter", "Uranus", "Neptune"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Astronomy",
+        "difficulty": "Hard",
+        "prompt": "What is the boundary around a black hole beyond which nothing, not even light, can escape?",
+        "correct": "Event horizon",
+        "wrong": ["Singularity", "Accretion disk", "Photon sphere"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Biology",
+        "difficulty": "Easy",
+        "prompt": "Which organ pumps blood throughout the human body?",
+        "correct": "Heart",
+        "wrong": ["Lungs", "Liver", "Kidneys"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Biology",
+        "difficulty": "Medium",
+        "prompt": "What type of blood cell is primarily responsible for fighting infections?",
+        "correct": "White blood cells",
+        "wrong": ["Red blood cells", "Platelets", "Plasma"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Biology",
+        "difficulty": "Hard",
+        "prompt": "What is the name of the process by which cells divide to produce two identical daughter cells?",
+        "correct": "Mitosis",
+        "wrong": ["Meiosis", "Osmosis", "Diffusion"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Economics",
+        "difficulty": "Easy",
+        "prompt": "What does 'GDP' stand for in economics?",
+        "correct": "Gross Domestic Product",
+        "wrong": ["Global Development Plan", "General Debt Percentage", "Government Deposit Pool"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Economics",
+        "difficulty": "Medium",
+        "prompt": "What term describes a general increase in prices and a fall in the purchasing value of money?",
+        "correct": "Inflation",
+        "wrong": ["Deflation", "Stagflation", "Recession"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Economics",
+        "difficulty": "Hard",
+        "prompt": "What is the name for a market structure where a single seller dominates the entire market?",
+        "correct": "Monopoly",
+        "wrong": ["Oligopoly", "Monopsony", "Cartel"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Cinema",
+        "difficulty": "Easy",
+        "prompt": "What is the name of the fictional African nation in the movie 'Black Panther'?",
+        "correct": "Wakanda",
+        "wrong": ["Zamunda", "Genosha", "Latveria"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Cinema",
+        "difficulty": "Medium",
+        "prompt": "Who directed the 1993 film 'Jurassic Park'?",
+        "correct": "Steven Spielberg",
+        "wrong": ["James Cameron", "George Lucas", "Ridley Scott"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Cinema",
+        "difficulty": "Hard",
+        "prompt": "Which non-English language film won the Academy Award for Best Picture in 2020?",
+        "correct": "Parasite",
+        "wrong": ["Roma", "Crouching Tiger, Hidden Dragon", "Life Is Beautiful"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Psychology",
+        "difficulty": "Easy",
+        "prompt": "Which part of the human nervous system includes the brain and spinal cord?",
+        "correct": "Central nervous system",
+        "wrong": ["Peripheral nervous system", "Autonomic nervous system", "Somatic nervous system"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Psychology",
+        "difficulty": "Medium",
+        "prompt": "Which psychologist is famous for the classical conditioning experiment involving dogs and a bell?",
+        "correct": "Ivan Pavlov",
+        "wrong": ["Sigmund Freud", "B.F. Skinner", "Carl Jung"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Psychology",
+        "difficulty": "Hard",
+        "prompt": "What term describes the mental discomfort experienced when holding two conflicting beliefs or values?",
+        "correct": "Cognitive dissonance",
+        "wrong": ["Confirmation bias", "Dunning-Kruger effect", "Placebo effect"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Architecture",
+        "difficulty": "Easy",
+        "prompt": "In which city is the Eiffel Tower located?",
+        "correct": "Paris",
+        "wrong": ["London", "Rome", "Berlin"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Architecture",
+        "difficulty": "Medium",
+        "prompt": "Which ancient Roman amphitheater is located in the center of Rome?",
+        "correct": "The Colosseum",
+        "wrong": ["The Pantheon", "The Acropolis", "Circus Maximus"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Architecture",
+        "difficulty": "Hard",
+        "prompt": "Which famous Spanish architect designed the Sagrada Familia in Barcelona?",
+        "correct": "Antoni Gaudi",
+        "wrong": ["Santiago Calatrava", "Frank Gehry", "Zaha Hadid"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Art",
+        "difficulty": "Easy",
+        "prompt": "Who painted the 'Mona Lisa'?",
+        "correct": "Leonardo da Vinci",
+        "wrong": ["Michelangelo", "Pablo Picasso", "Vincent van Gogh"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Art",
+        "difficulty": "Medium",
+        "prompt": "Which art movement is Vincent van Gogh most closely associated with?",
+        "correct": "Post-Impressionism",
+        "wrong": ["Cubism", "Surrealism", "Baroque"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Art",
+        "difficulty": "Hard",
+        "prompt": "In which museum is the famous painting 'The Starry Night' permanently housed?",
+        "correct": "Museum of Modern Art (MoMA)",
+        "wrong": ["The Louvre", "The Met", "Van Gogh Museum"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Languages",
+        "difficulty": "Easy",
+        "prompt": "Which language has the most native speakers in the world?",
+        "correct": "Mandarin Chinese",
+        "wrong": ["English", "Spanish", "Hindi"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Languages",
+        "difficulty": "Medium",
+        "prompt": "What is the official language of Brazil?",
+        "correct": "Portuguese",
+        "wrong": ["Spanish", "French", "Italian"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Languages",
+        "difficulty": "Hard",
+        "prompt": "Which ancient script was deciphered using the Rosetta Stone?",
+        "correct": "Egyptian hieroglyphs",
+        "wrong": ["Cuneiform", "Linear B", "Sanskrit"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Chemistry",
+        "difficulty": "Easy",
+        "prompt": "What is the chemical formula for water?",
+        "correct": "H2O",
+        "wrong": ["CO2", "NaCl", "O2"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Chemistry",
+        "difficulty": "Medium",
+        "prompt": "What is the pH value of pure neutral water at 25°C?",
+        "correct": "7",
+        "wrong": ["0", "5", "14"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Chemistry",
+        "difficulty": "Hard",
+        "prompt": "Which element is the lightest and most abundant in the universe?",
+        "correct": "Hydrogen",
+        "wrong": ["Helium", "Carbon", "Oxygen"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Law",
+        "difficulty": "Easy",
+        "prompt": "What is the term for a formal written accusation of a crime?",
+        "correct": "Indictment",
+        "wrong": ["Subpoena", "Verdict", "Affidavit"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Law",
+        "difficulty": "Medium",
+        "prompt": "What does the Latin legal phrase 'pro bono' mean?",
+        "correct": "For the public good",
+        "wrong": ["Beyond a doubt", "In good faith", "By the law"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Botany",
+        "difficulty": "Easy",
+        "prompt": "Which pigment gives plants their green color?",
+        "correct": "Chlorophyll",
+        "wrong": ["Melanin", "Carotene", "Hemoglobin"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Botany",
+        "difficulty": "Medium",
+        "prompt": "What is the process by which water vapor is released from plant leaves?",
+        "correct": "Transpiration",
+        "wrong": ["Germination", "Pollination", "Fermentation"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Marine Life",
+        "difficulty": "Easy",
+        "prompt": "What is the largest living animal on Earth?",
+        "correct": "Blue whale",
+        "wrong": ["Whale shark", "Giant squid", "Orca"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Marine Life",
+        "difficulty": "Medium",
+        "prompt": "How many hearts does an octopus have?",
+        "correct": "3",
+        "wrong": ["1", "2", "4"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Fashion",
+        "difficulty": "Easy",
+        "prompt": "Which city is widely considered the home of haute couture?",
+        "correct": "Paris",
+        "wrong": ["Milan", "New York", "Tokyo"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Fashion",
+        "difficulty": "Medium",
+        "prompt": "Which fabric is traditionally produced by the larvae of the mulberry silkworm?",
+        "correct": "Silk",
+        "wrong": ["Linen", "Cashmere", "Velvet"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Philosophy",
+        "difficulty": "Easy",
+        "prompt": "Which ancient Greek philosopher was the teacher of Plato?",
+        "correct": "Socrates",
+        "wrong": ["Aristotle", "Epicurus", "Pythagoras"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Philosophy",
+        "difficulty": "Medium",
+        "prompt": "Who wrote the famous philosophical statement 'I think, therefore I am'?",
+        "correct": "Rene Descartes",
+        "wrong": ["Immanuel Kant", "John Locke", "Friedrich Nietzsche"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Gaming",
+        "difficulty": "Easy",
+        "prompt": "What is the best-selling video game of all time?",
+        "correct": "Minecraft",
+        "wrong": ["Grand Theft Auto V", "Tetris", "Fortnite"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Gaming",
+        "difficulty": "Medium",
+        "prompt": "In the 'Super Mario' series, what is the name of Mario's green dinosaur companion?",
+        "correct": "Yoshi",
+        "wrong": ["Luigi", "Toad", "Bowser"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Cars & Aviation",
+        "difficulty": "Easy",
+        "prompt": "Which car manufacturer produces the 'Mustang'?",
+        "correct": "Ford",
+        "wrong": ["Chevrolet", "Dodge", "Toyota"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Cars & Aviation",
+        "difficulty": "Medium",
+        "prompt": "Who were the two brothers credited with inventing and flying the world's first successful motor-operated airplane?",
+        "correct": "The Wright brothers",
+        "wrong": ["The Lumiere brothers", "The Montgolfier brothers", "The Warner brothers"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Health",
+        "difficulty": "Easy",
+        "prompt": "Which vitamin is primarily produced by the human skin when exposed to sunlight?",
+        "correct": "Vitamin D",
+        "wrong": ["Vitamin C", "Vitamin A", "Vitamin B12"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Health",
+        "difficulty": "Medium",
+        "prompt": "What is the normal resting body temperature for an average adult in degrees Celsius?",
+        "correct": "37",
+        "wrong": ["35", "39", "40"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "World Cultures",
+        "difficulty": "Easy",
+        "prompt": "What is the traditional Japanese art of paper folding called?",
+        "correct": "Origami",
+        "wrong": ["Ikebana", "Bonsai", "Kabuki"],
+        "source_url": null,
+        "source_license": "original"
     }
 ]
