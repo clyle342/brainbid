@@ -13,6 +13,7 @@ const insertRaw =(db: Db, overrides: Record<string, string> = {}) => {
         wrong1: 'Kisumu',
         wrong2: 'Nakuru',
         wrong3: 'Mombasa',
+        source_url: 'null',
         source_license: 'original',
         ...overrides
     };
