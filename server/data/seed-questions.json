@@ -261,7 +261,7 @@
     {
         "topic": "Music",
         "difficulty": "Medium",
-        "prompt": "Which artist released the hit song 'Thriller' in 1982?",
+        "prompt": "Which artist released the album 'Thriller' in 1982?",
         "correct": "Michael Jackson",
         "wrong": ["Prince", "Stevie Wonder", "Lionel Richie"],
         "source_url": null,
@@ -768,6 +768,456 @@
         "prompt": "What is the traditional Japanese art of paper folding called?",
         "correct": "Origami",
         "wrong": ["Ikebana", "Bonsai", "Kabuki"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Photography",
+        "difficulty": "Easy",
+        "prompt": "What does the 'ISO' setting on a camera primarily control?",
+        "correct": "Sensor sensitivity to light",
+        "wrong": ["Shutter speed", "Lens focal length", "White balance"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Photography",
+        "difficulty": "Medium",
+        "prompt": "What is the term for the pleasing out-of-focus blur in the background of a photograph?",
+        "correct": "Bokeh",
+        "wrong": ["Vignette", "Exposure", "Flare"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Photography",
+        "difficulty": "Hard",
+        "prompt": "Which f-stop number lets in the most light through a camera lens?",
+        "correct": "f/1.4",
+        "wrong": ["f/2.8", "f/8", "f/16"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Chess",
+        "difficulty": "Easy",
+        "prompt": "Which chess piece is allowed to jump over other pieces?",
+        "correct": "Knight",
+        "wrong": ["Bishop", "Rook", "Queen"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Chess",
+        "difficulty": "Medium",
+        "prompt": "What is the special move called when the king and a rook move simultaneously?",
+        "correct": "Castling",
+        "wrong": ["En passant", "Promotion", "Forking"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Chess",
+        "difficulty": "Hard",
+        "prompt": "What is a position where a player has no legal move and is not in check called?",
+        "correct": "Stalemate",
+        "wrong": ["Checkmate", "Perpetual check", "Zugzwang"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Geology",
+        "difficulty": "Easy",
+        "prompt": "Which type of rock is formed from cooled and solidified magma or lava?",
+        "correct": "Igneous",
+        "wrong": ["Sedimentary", "Metamorphic", "Fossiliferous"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Geology",
+        "difficulty": "Medium",
+        "prompt": "Which scale is commonly used to measure the magnitude of earthquakes?",
+        "correct": "Richter scale",
+        "wrong": ["Beaufort scale", "Mohs scale", "Saffir-Simpson scale"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Geology",
+        "difficulty": "Hard",
+        "prompt": "What is the boundary between the Earth's crust and the mantle called?",
+        "correct": "Mohorovicic discontinuity",
+        "wrong": ["Gutenberg discontinuity", "Asthenosphere", "Subduction zone"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Meteorology",
+        "difficulty": "Easy",
+        "prompt": "Which instrument is used to measure atmospheric pressure?",
+        "correct": "Barometer",
+        "wrong": ["Anemometer", "Hygrometer", "Thermometer"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Meteorology",
+        "difficulty": "Medium",
+        "prompt": "What type of cloud is tall, anvil-shaped, and associated with thunderstorms?",
+        "correct": "Cumulonimbus",
+        "wrong": ["Cirrus", "Stratus", "Altocumulus"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Meteorology",
+        "difficulty": "Hard",
+        "prompt": "What phenomenon causes moving air in the Northern Hemisphere to deflect to the right?",
+        "correct": "Coriolis effect",
+        "wrong": ["Doppler effect", "Greenhouse effect", "Venturi effect"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Cryptography",
+        "difficulty": "Easy",
+        "prompt": "In a Caesar cipher, how is a message encrypted?",
+        "correct": "Shifting letters by a fixed number",
+        "wrong": ["Reversing the entire sentence", "Replacing words with numbers", "Splitting text into pairs"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Cryptography",
+        "difficulty": "Medium",
+        "prompt": "What was the name of the German cipher machine cracked by Allied cryptanalysts in World War II?",
+        "correct": "Enigma",
+        "wrong": ["Lorenz", "Colossus", "Vigenere"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Cryptography",
+        "difficulty": "Hard",
+        "prompt": "Which type of encryption uses a matched public key and private key?",
+        "correct": "Asymmetric encryption",
+        "wrong": ["Symmetric encryption", "Hashing", "Steganography"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Theater",
+        "difficulty": "Easy",
+        "prompt": "What is a long speech given by a single character alone on stage called?",
+        "correct": "Soliloquy",
+        "wrong": ["Dialogue", "Aside", "Epilogue"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Theater",
+        "difficulty": "Medium",
+        "prompt": "In traditional theater superstition, which Shakespeare play is nicknamed 'The Scottish Play'?",
+        "correct": "Macbeth",
+        "wrong": ["Hamlet", "Othello", "King Lear"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Robotics",
+        "difficulty": "Easy",
+        "prompt": "What component allows a robot to detect light, distance, or temperature?",
+        "correct": "Sensor",
+        "wrong": ["Actuator", "Resistor", "Chassis"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Robotics",
+        "difficulty": "Medium",
+        "prompt": "Which author coined the word 'robot' in the 1920 play 'R.U.R.'?",
+        "correct": "Karel Capek",
+        "wrong": ["Isaac Asimov", "Arthur C. Clarke", "Mary Shelley"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Robotics",
+        "difficulty": "Hard",
+        "prompt": "What term describes the number of independent ways a robotic arm can move?",
+        "correct": "Degrees of freedom",
+        "wrong": ["Inverse kinematics", "Torque ratio", "Payload capacity"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Journalism",
+        "difficulty": "Easy",
+        "prompt": "What is the line at the start of a newspaper article that names its author?",
+        "correct": "Byline",
+        "wrong": ["Headline", "Dateline", "Masthead"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Journalism",
+        "difficulty": "Medium",
+        "prompt": "What is the traditional newsroom structure that puts the most important facts in the very first paragraph?",
+        "correct": "Inverted pyramid",
+        "wrong": ["Narrative arc", "Hourglass model", "Feature lead"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Oceanography",
+        "difficulty": "Easy",
+        "prompt": "What is the deepest known point in Earth's oceans?",
+        "correct": "Challenger Deep",
+        "wrong": ["Tonga Trench", "Puerto Rico Trench", "Java Trench"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Oceanography",
+        "difficulty": "Medium",
+        "prompt": "Which warm ocean current flows from the Gulf of Mexico across the Atlantic toward Western Europe?",
+        "correct": "Gulf Stream",
+        "wrong": ["Humboldt Current", "Kuroshio Current", "Benguela Current"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Oceanography",
+        "difficulty": "Hard",
+        "prompt": "What is the ocean layer where water temperature drops most rapidly with depth?",
+        "correct": "Thermocline",
+        "wrong": ["Halocline", "Pycnocline", "Abyssal zone"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Linguistics",
+        "difficulty": "Easy",
+        "prompt": "What do you call a word that reads the same forwards and backwards, such as 'level'?",
+        "correct": "Palindrome",
+        "wrong": ["Anagram", "Homophone", "Oxymoron"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Linguistics",
+        "difficulty": "Medium",
+        "prompt": "What is the study of the origin and historical development of words?",
+        "correct": "Etymology",
+        "wrong": ["Syntax", "Phonetics", "Morphology"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Linguistics",
+        "difficulty": "Hard",
+        "prompt": "What is the smallest unit of meaning in a language called?",
+        "correct": "Morpheme",
+        "wrong": ["Phoneme", "Grapheme", "Syllable"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Agriculture",
+        "difficulty": "Easy",
+        "prompt": "What practice involves growing different crops in the same field in sequential seasons to maintain soil health?",
+        "correct": "Crop rotation",
+        "wrong": ["Monoculture", "Slash-and-burn", "Hydroponics"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Agriculture",
+        "difficulty": "Medium",
+        "prompt": "Which three primary nutrients are represented by the N-P-K numbers on fertilizer bags?",
+        "correct": "Nitrogen, Phosphorus, Potassium",
+        "wrong": ["Nickel, Platinum, Krypton", "Nitrogen, Calcium, Potassium", "Sodium, Phosphorus, Iron"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Agriculture",
+        "difficulty": "Hard",
+        "prompt": "What is the method of growing plants in a nutrient-rich water solution without soil?",
+        "correct": "Hydroponics",
+        "wrong": ["Terracing", "Silviculture", "Composting"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Board Games",
+        "difficulty": "Easy",
+        "prompt": "In Scrabble, how many bonus points are awarded for playing all seven tiles in a single turn?",
+        "correct": "50",
+        "wrong": ["25", "40", "100"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Board Games",
+        "difficulty": "Medium",
+        "prompt": "In standard Monopoly, which property is the most expensive on the board?",
+        "correct": "Boardwalk",
+        "wrong": ["Park Place", "Pennsylvania Avenue", "Marvin Gardens"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Spaceflight",
+        "difficulty": "Easy",
+        "prompt": "Who was the first human to travel into outer space?",
+        "correct": "Yuri Gagarin",
+        "wrong": ["Neil Armstrong", "John Glenn", "Buzz Aldrin"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Spaceflight",
+        "difficulty": "Medium",
+        "prompt": "What was the name of the first artificial satellite ever launched into Earth orbit?",
+        "correct": "Sputnik 1",
+        "wrong": ["Explorer 1", "Vostok 1", "Voyager 1"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Spaceflight",
+        "difficulty": "Hard",
+        "prompt": "Which NASA spacecraft became the first human-made object to enter interstellar space?",
+        "correct": "Voyager 1",
+        "wrong": ["Pioneer 10", "New Horizons", "Cassini"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Forensics",
+        "difficulty": "Easy",
+        "prompt": "Which three basic patterns are used to classify human fingerprints?",
+        "correct": "Loop, whorl, and arch",
+        "wrong": ["Spiral, curve, and dot", "Wave, ridge, and ring", "Line, fork, and circle"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Forensics",
+        "difficulty": "Medium",
+        "prompt": "What chemical glows blue under ultraviolet light when it reacts with iron in blood?",
+        "correct": "Luminol",
+        "wrong": ["Ethanol", "Acetone", "Formaldehyde"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Folklore",
+        "difficulty": "Easy",
+        "prompt": "In West African and Caribbean folklore, what kind of creature is the trickster character Anansi?",
+        "correct": "Spider",
+        "wrong": ["Rabbit", "Hyena", "Crow"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Folklore",
+        "difficulty": "Medium",
+        "prompt": "In Japanese folklore, what is a 'Kitsune'?",
+        "correct": "Fox spirit",
+        "wrong": ["Mountain ogre", "Water imp", "Thunder bird"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Typography",
+        "difficulty": "Easy",
+        "prompt": "What are the small decorative strokes at the ends of letters in fonts like Times New Roman called?",
+        "correct": "Serifs",
+        "wrong": ["Kerns", "Glyphs", "Ligatures"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Typography",
+        "difficulty": "Medium",
+        "prompt": "What term refers to adjusting the horizontal spacing between two specific characters?",
+        "correct": "Kerning",
+        "wrong": ["Leading", "Tracking", "Alignment"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Typography",
+        "difficulty": "Hard",
+        "prompt": "What is the vertical space between lines of text called?",
+        "correct": "Leading",
+        "wrong": ["Kerning", "Baseline", "X-height"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Coffee & Tea",
+        "difficulty": "Easy",
+        "prompt": "Which coffee drink is made by adding hot water to a shot of espresso?",
+        "correct": "Americano",
+        "wrong": ["Macchiato", "Cortado", "Flat white"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Coffee & Tea",
+        "difficulty": "Medium",
+        "prompt": "Which two species account for nearly all commercially grown coffee in the world?",
+        "correct": "Arabica and Robusta",
+        "wrong": ["Liberica and Excelsa", "Typica and Bourbon", "Caturra and Geisha"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Coffee & Tea",
+        "difficulty": "Hard",
+        "prompt": "From which plant are true green, black, oolong, and white teas all made?",
+        "correct": "Camellia sinensis",
+        "wrong": ["Aspalathus linearis", "Hibiscus sabdariffa", "Ilex paraguariensis"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Urban Planning",
+        "difficulty": "Easy",
+        "prompt": "What is a designated belt of parks or farmland kept around a city to limit urban sprawl called?",
+        "correct": "Greenbelt",
+        "wrong": ["Subdivision", "Cul-de-sac", "Roundabout"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Urban Planning",
+        "difficulty": "Medium",
+        "prompt": "What is the urban planning concept where daily needs are reachable by walking or biking within 15 minutes?",
+        "correct": "15-minute city",
+        "wrong": ["Garden city", "Radiant city", "Linear city"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Fashion History",
+        "difficulty": "Easy",
+        "prompt": "Who designed the iconic 'Little Black Dress' popularized in the 1920s?",
+        "correct": "Coco Chanel",
+        "wrong": ["Christian Dior", "Yves Saint Laurent", "Elsa Schiaparelli"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Fashion History",
+        "difficulty": "Medium",
+        "prompt": "Which French fashion house introduced the 'New Look' silhouette in 1947?",
+        "correct": "Christian Dior",
+        "wrong": ["Balenciaga", "Givenchy", "Lanvin"],
         "source_url": null,
         "source_license": "original"
     }

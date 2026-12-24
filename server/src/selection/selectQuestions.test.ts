@@ -1,15 +1,12 @@
 import { describe, it, expect } from "vitest";
 import {selectQuestions} from './selectQuestions';
 import type { QuestionRow } from "../db/questionTypes";
-import { start } from "node:repl";
-import { stat } from "node:fs";
-import { randomBytes } from "node:crypto";
 
 const makeRow = (id: number, topic: string): QuestionRow => ({
     id,
     topic,
     difficulty: 'easy',
-    prompt: 'Question ${id)?',
+    prompt: `Question ${id}?`,
     correct: 'right',
     wrong1: 'w1',
     wrong2: 'w2',
@@ -59,7 +56,7 @@ describe ('selectQuestions: the basics', () => {
 });
 
 it ('returns the number of questions asked for', () => {
-    expect (selectQuestions(threeTopics() {count: 6, random: seededRandom(1)})).toHaveLength (6);
+    expect (selectQuestions(threeTopics(), {count: 6, random: seededRandom(1)})).toHaveLength (6);
 });
 
 it ('never repeats a question', () => {

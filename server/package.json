@@ -4,10 +4,12 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-  "test": "vitest run",
-  "typecheck": "tsc --noEmit",
-  "load-seed": "tsx scripts/load-seed.ts"
-},
+    "dev": "tsx watch src/index.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "load-seed": "tsx scripts/load-seed.ts",
+    "try-selection": "tsx scripts/try-selection.ts"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
