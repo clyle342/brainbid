@@ -146,8 +146,8 @@ The game engine is built tests first. The tests cover scoring, the 15-second tim
 
 - [x] Project setup
 - [x] Game engine and logic tests
-- [ ] Question database and import script
-- [ ] Question selection (no repeats, topic variety)
+- [x] Question database and import script
+- [x] Question selection (no repeats, topic variety)
 - [ ] Solo game in the browser
 - [ ] Results screen with accuracy per topic
 - [ ] Rooms and real-time multiplayer
