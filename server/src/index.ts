@@ -1,5 +1,5 @@
 import { openDatabase } from './db/database';
-import { createApp } from './http/app';
+import { createApp } from '../http/app';
 import { createSoloService } from './solo/soloService';
 
 const PORT = 3000;

@@ -121,7 +121,7 @@ Wait for answers
    |-- everyone answered OR timer ended? -- no --> keep waiting
    | yes
    v
-Score each player (correct and on time = 100, otherwise 0)
+Score each player (correct and on time = 100, otherwise 0)| 2026-12-25 | Players will choose the number of questions (after B2.2) | More flexible games; 10 stays the default |
    |
    v
 Send reveal: correct option, points, current ranking (5 seconds)
@@ -302,7 +302,7 @@ After every stage, write a 5-line decision record here: what I built, what I rej
 
 ## 13. Current status
 
-- Last completed: Milestone 0
-- Working on: Milestone 1 (game engine)
-- Next: Milestone 2 (questions and database)
+- Last completed: Milestone 2
+- Working on: Milestone 2.2 (game engine)
+- Next: Milestone 3 (questions and database)
 - Open questions: final game name, hosting choice
