@@ -3,9 +3,11 @@ import { getTopics, nextStep, sendAnswer, startGame } from './api';
 import { QuestionCard } from './QuestionCard';
 import { Results } from './Results';
 import { TopicPicker } from './TopicPicker';
+import { Welcome } from './Welcome';
 import type { QuestionStep, Reveal, SoloResults, TopicCount } from './types';
 
 function App() {
+  const [welcomed, setWelcomed] = useState(false);
   const [topics, setTopics] = useState<TopicCount[]>([]);
   const [step, setStep] = useState<QuestionStep | SoloResults | null>(null);
   const [reveal, setReveal] = useState<Reveal | null>(null);
@@ -58,6 +60,7 @@ function App() {
         </>
       );
     }
+    if (!welcomed) return <Welcome onPlay={() => setWelcomed(true)} />;
     if (topics.length === 0) return <p>Loading topics…</p>;
     if (step === null) return <TopicPicker topics={topics} onStart={handleStart} />;
     if (step.kind === 'results') return <Results results={step} onPlayAgain={() => setStep(null)} />;
