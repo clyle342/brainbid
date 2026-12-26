@@ -11,11 +11,11 @@ export function getTopics (): Promise<TopicCount[]> {
     return request ('/api/topics');
 }
 
-export function startGame (topics: string[]): Promise<QuestionStep> {
+export function startGame (topics: string[], count: number): Promise<QuestionStep> {
     return request ('/api/solo', {
         method: 'POST',
         headers: {"Content-Type": 'application/json'},
-        body: JSON.stringify({topics})
+        body: JSON.stringify({topics, count}),
     });
 }
 

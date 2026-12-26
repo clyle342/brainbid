@@ -1220,5 +1220,950 @@
         "wrong": ["Balenciaga", "Givenchy", "Lanvin"],
         "source_url": null,
         "source_license": "original"
+    },
+    {
+        "topic": "Mycology",
+        "difficulty": "Easy",
+        "prompt": "What kingdom of living organisms do mushrooms belong to?",
+        "correct": "Fungi",
+        "wrong": ["Plantae", "Animalia", "Protista"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Mycology",
+        "difficulty": "Medium",
+        "prompt": "What is the thread-like underground network that makes up the main body of a fungus?",
+        "correct": "Mycelium",
+        "wrong": ["Rhizome", "Taproot", "Tendril"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Mycology",
+        "difficulty": "Hard",
+        "prompt": "Which fungal cell wall polysaccharide gives mushrooms structural rigidity?",
+        "correct": "Chitin",
+        "wrong": ["Cellulose", "Lignin", "Peptidoglycan"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Horology",
+        "difficulty": "Easy",
+        "prompt": "What is the traditional name for the horizontal dial and shadow-casting gnomon that tells time using the sun?",
+        "correct": "Sundial",
+        "wrong": ["Astrolabe", "Hourglass", "Chronometer"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Horology",
+        "difficulty": "Medium",
+        "prompt": "What mechanical device inside a watch regulates the steady release of energy from the mainspring?",
+        "correct": "Escapement",
+        "wrong": ["Bezel", "Crown", "Oscillator"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Horology",
+        "difficulty": "Hard",
+        "prompt": "Which Swiss-invented rotating cage mechanism counters the effect of gravity on a mechanical watch's accuracy?",
+        "correct": "Tourbillon",
+        "wrong": ["Chronograph", "Perpetual calendar", "Repeater"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Cartography",
+        "difficulty": "Easy",
+        "prompt": "What symbol on a map shows the cardinal directions north, south, east, and west?",
+        "correct": "Compass rose",
+        "wrong": ["Scale bar", "Legend", "Graticule"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Cartography",
+        "difficulty": "Medium",
+        "prompt": "What are lines on a topographic map that connect points of equal elevation?",
+        "correct": "Contour lines",
+        "wrong": ["Isobars", "Isotherms", "Meridians"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Cartography",
+        "difficulty": "Hard",
+        "prompt": "Which cylindrical map projection dramatically enlarges landmasses near the poles, such as Greenland?",
+        "correct": "Mercator projection",
+        "wrong": ["Robinson projection", "Winkel tripel projection", "Mollweide projection"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Vexillology",
+        "difficulty": "Easy",
+        "prompt": "What is the study of flags called?",
+        "correct": "Vexillology",
+        "wrong": ["Heraldry", "Numismatics", "Philately"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Vexillology",
+        "difficulty": "Medium",
+        "prompt": "Which country is the only one in the world whose national flag is not a rectangle?",
+        "correct": "Nepal",
+        "wrong": ["Switzerland", "Vatican City", "Bhutan"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Vexillology",
+        "difficulty": "Hard",
+        "prompt": "What is the technical term for the upper-left corner of a flag closest to the flagpole?",
+        "correct": "Canton",
+        "wrong": ["Fly", "Hoist", "Field"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Numismatics",
+        "difficulty": "Easy",
+        "prompt": "What is the term for the study and collection of coins and paper currency?",
+        "correct": "Numismatics",
+        "wrong": ["Philately", "Cartography", "Epigraphy"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Numismatics",
+        "difficulty": "Medium",
+        "prompt": "What are the raised ridges around the edge of a coin historically meant to prevent?",
+        "correct": "Coin clipping",
+        "wrong": ["Rusting", "Counterfeit ink", "Static buildup"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Numismatics",
+        "difficulty": "Hard",
+        "prompt": "In coin terminology, what is the front 'heads' side of a coin officially called?",
+        "correct": "Obverse",
+        "wrong": ["Reverse", "Planchet", "Relief"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Philately",
+        "difficulty": "Easy",
+        "prompt": "What do philatelists collect?",
+        "correct": "Postage stamps",
+        "wrong": ["Vinyl records", "Antique maps", "Fossils"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Philately",
+        "difficulty": "Medium",
+        "prompt": "What was the name of the world's first adhesive postage stamp issued in 1840?",
+        "correct": "Penny Black",
+        "wrong": ["Two Penny Blue", "Inverted Jenny", "Treskilling Yellow"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Philately",
+        "difficulty": "Hard",
+        "prompt": "What famous US airmail stamp misprint features an upside-down Curtiss JN-4 biplane?",
+        "correct": "Inverted Jenny",
+        "wrong": ["Blue Mauritius", "Basel Dove", "British Guiana One-Cent"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Paleontology",
+        "difficulty": "Easy",
+        "prompt": "What type of scientist studies fossils to understand ancient life on Earth?",
+        "correct": "Paleontologist",
+        "wrong": ["Archaeologist", "Geodesist", "Ornithologist"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Paleontology",
+        "difficulty": "Medium",
+        "prompt": "During which geological period did Tyrannosaurus rex live?",
+        "correct": "Cretaceous",
+        "wrong": ["Jurassic", "Triassic", "Permian"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Paleontology",
+        "difficulty": "Hard",
+        "prompt": "What is the name of the famous transitional fossil bridging dinosaurs and modern birds?",
+        "correct": "Archaeopteryx",
+        "wrong": ["Tiktaalik", "Pteranodon", "Coelacanth"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Entomology",
+        "difficulty": "Easy",
+        "prompt": "How many legs does an adult insect have?",
+        "correct": "6",
+        "wrong": ["4", "8", "10"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Entomology",
+        "difficulty": "Medium",
+        "prompt": "Which order of insects includes beetles, the largest group of living organisms on Earth?",
+        "correct": "Coleoptera",
+        "wrong": ["Lepidoptera", "Hymenoptera", "Diptera"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Entomology",
+        "difficulty": "Hard",
+        "prompt": "What is the hardened protective front wing cover of a beetle called?",
+        "correct": "Elytra",
+        "wrong": ["Thorax", "Spiracle", "Ovipositor"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Ornithology",
+        "difficulty": "Easy",
+        "prompt": "Which bird is capable of flying backward?",
+        "correct": "Hummingbird",
+        "wrong": ["Kingfisher", "Swift", "Albatross"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Ornithology",
+        "difficulty": "Medium",
+        "prompt": "Which seabird has the longest wingspan of any living bird?",
+        "correct": "Wandering albatross",
+        "wrong": ["Andean condor", "Pelican", "Frigatebird"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Ornithology",
+        "difficulty": "Hard",
+        "prompt": "What is the specialized vocal organ in birds that allows them to sing complex notes?",
+        "correct": "Syrinx",
+        "wrong": ["Larynx", "Crop", "Gizzard"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Herpetology",
+        "difficulty": "Easy",
+        "prompt": "What is the term for reptiles and amphibians that rely on external sources to regulate body temperature?",
+        "correct": "Ectothermic",
+        "wrong": ["Endothermic", "Homeothermic", "Bioluminescent"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Herpetology",
+        "difficulty": "Medium",
+        "prompt": "What is the largest living species of lizard in the world?",
+        "correct": "Komodo dragon",
+        "wrong": ["Gila monster", "Green iguana", "Nile monitor"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Herpetology",
+        "difficulty": "Hard",
+        "prompt": "Which sensory organ in the roof of a snake's mouth detects airborne scent particles from its tongue?",
+        "correct": "Jacobson's organ",
+        "wrong": ["Lateral line", "Ampullae of Lorenzini", "Tympanum"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Acoustics",
+        "difficulty": "Easy",
+        "prompt": "What unit is commonly used to measure the intensity or loudness of sound?",
+        "correct": "Decibel",
+        "wrong": ["Hertz", "Watt", "Lumen"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Acoustics",
+        "difficulty": "Medium",
+        "prompt": "What phenomenon causes the pitch of a siren to sound higher as it approaches and lower as it moves away?",
+        "correct": "Doppler effect",
+        "wrong": ["Resonance", "Refraction", "Diffraction"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Acoustics",
+        "difficulty": "Hard",
+        "prompt": "What is an ultra-quiet room designed to completely absorb reflections of sound waves called?",
+        "correct": "Anechoic chamber",
+        "wrong": ["Reverberation room", "Faraday cage", "Vacuum bell"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Optics",
+        "difficulty": "Easy",
+        "prompt": "What optical device bends light to separate white light into a spectrum of colors?",
+        "correct": "Prism",
+        "wrong": ["Polarizer", "Aperture", "Shutter"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Optics",
+        "difficulty": "Medium",
+        "prompt": "What is the bending of a light ray as it passes from one transparent medium into another called?",
+        "correct": "Refraction",
+        "wrong": ["Reflection", "Scattering", "Polarization"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Optics",
+        "difficulty": "Hard",
+        "prompt": "Which physical law relates the angles of incidence and refraction to the refractive indices of two media?",
+        "correct": "Snell's law",
+        "wrong": ["Hooke's law", "Boyle's law", "Ohm's law"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Thermodynamics",
+        "difficulty": "Easy",
+        "prompt": "In which state of matter do particles have the highest average kinetic energy?",
+        "correct": "Gas",
+        "wrong": ["Liquid", "Solid", "Ice"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Thermodynamics",
+        "difficulty": "Medium",
+        "prompt": "What is the theoretical lowest possible temperature where molecular motion reaches a minimum?",
+        "correct": "Absolute zero",
+        "wrong": ["Triple point", "Freezing point", "Curie point"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Thermodynamics",
+        "difficulty": "Hard",
+        "prompt": "Which thermodynamic quantity measures the degree of disorder or randomness in a system?",
+        "correct": "Entropy",
+        "wrong": ["Enthalpy", "Conductivity", "Viscosity"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Metallurgy",
+        "difficulty": "Easy",
+        "prompt": "Which alloy is primarily made by mixing copper and tin?",
+        "correct": "Bronze",
+        "wrong": ["Brass", "Steel", "Pewter"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Metallurgy",
+        "difficulty": "Medium",
+        "prompt": "Which element is added to iron to produce stainless steel that resists rusting?",
+        "correct": "Chromium",
+        "wrong": ["Zinc", "Lead", "Magnesium"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Metallurgy",
+        "difficulty": "Hard",
+        "prompt": "What is the heat-treatment process that slowly cools metal to soften it and relieve internal stress?",
+        "correct": "Annealing",
+        "wrong": ["Quenching", "Galvanizing", "Anodizing"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Ceramics",
+        "difficulty": "Easy",
+        "prompt": "What high-temperature oven is used to fire and harden clay pottery?",
+        "correct": "Kiln",
+        "wrong": ["Foundry", "Autoclave", "Crucible"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Ceramics",
+        "difficulty": "Medium",
+        "prompt": "What fine, translucent white ceramic was originally developed in China?",
+        "correct": "Porcelain",
+        "wrong": ["Terracotta", "Earthenware", "Adobe"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Ceramics",
+        "difficulty": "Hard",
+        "prompt": "What is the term for the first firing of raw clay to turn it into a hardened, unglazed state?",
+        "correct": "Bisque firing",
+        "wrong": ["Glaze firing", "Raku firing", "Slip casting"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Textiles",
+        "difficulty": "Easy",
+        "prompt": "On a weaving loom, what are the lengthwise threads held under tension called?",
+        "correct": "Warp",
+        "wrong": ["Weft", "Selvedge", "Bobbin"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Textiles",
+        "difficulty": "Medium",
+        "prompt": "Which natural plant fiber is used to make linen fabric?",
+        "correct": "Flax",
+        "wrong": ["Jute", "Cotton", "Bamboo"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Textiles",
+        "difficulty": "Hard",
+        "prompt": "What traditional Indonesian wax-resist dyeing technique creates intricate patterns on cloth?",
+        "correct": "Batik",
+        "wrong": ["Ikat", "Shibori", "Damask"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Calligraphy",
+        "difficulty": "Easy",
+        "prompt": "What is the pointed metal or reed tip of a fountain or dip pen called?",
+        "correct": "Nib",
+        "wrong": ["Ferrule", "Shaft", "Barrel"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Calligraphy",
+        "difficulty": "Medium",
+        "prompt": "What is the Japanese art of brush-and-ink calligraphy called?",
+        "correct": "Shodo",
+        "wrong": ["Kendo", "Sado", "Budo"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Calligraphy",
+        "difficulty": "Hard",
+        "prompt": "Which medieval western European calligraphy style was characterized by dense, angular, dark letterforms?",
+        "correct": "Blackletter",
+        "wrong": ["Copperplate", "Spencerian", "Uncial"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Baking",
+        "difficulty": "Easy",
+        "prompt": "Which microorganism makes bread dough rise by producing carbon dioxide gas?",
+        "correct": "Yeast",
+        "wrong": ["Lactobacillus", "Penicillium", "Algae"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Baking",
+        "difficulty": "Medium",
+        "prompt": "What elastic protein network forms when wheat flour is mixed with water and kneaded?",
+        "correct": "Gluten",
+        "wrong": ["Casein", "Gelatin", "Albumin"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Baking",
+        "difficulty": "Hard",
+        "prompt": "What chemical browning reaction occurs between amino acids and reducing sugars when crusts bake?",
+        "correct": "Maillard reaction",
+        "wrong": ["Caramelization", "Saponification", "Emulsification"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Fermentation",
+        "difficulty": "Easy",
+        "prompt": "What fermented cabbage dish is a staple side in Korean cuisine?",
+        "correct": "Kimchi",
+        "wrong": ["Sauerkraut", "Miso", "Tempeh"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Fermentation",
+        "difficulty": "Medium",
+        "prompt": "What symbiotic culture of bacteria and yeast is used to brew kombucha?",
+        "correct": "SCOBY",
+        "wrong": ["Koji", "Starter levain", "Roux"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Fermentation",
+        "difficulty": "Hard",
+        "prompt": "Which mold fungus is used in Japan to ferment soybeans into miso and soy sauce?",
+        "correct": "Aspergillus oryzae",
+        "wrong": ["Saccharomyces cerevisiae", "Acetobacter aceti", "Rhizopus oligosporus"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Maritime",
+        "difficulty": "Easy",
+        "prompt": "On a ship, what is the left side called when facing forward toward the bow?",
+        "correct": "Port",
+        "wrong": ["Starboard", "Stern", "Aft"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Maritime",
+        "difficulty": "Medium",
+        "prompt": "One knot of ship speed equals one of which distance unit per hour?",
+        "correct": "Nautical mile",
+        "wrong": ["Statute mile", "Kilometer", "Fathom"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Maritime",
+        "difficulty": "Hard",
+        "prompt": "What traditional navigation instrument measures the angle between a celestial body and the horizon?",
+        "correct": "Sextant",
+        "wrong": ["Compass", "Binnacle", "Windlass"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Railways",
+        "difficulty": "Easy",
+        "prompt": "What is the standard distance between the inner faces of the two rails on most railways worldwide?",
+        "correct": "1,435 mm (4 ft 8.5 in)",
+        "wrong": ["1,000 mm", "1,676 mm", "1,200 mm"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Railways",
+        "difficulty": "Medium",
+        "prompt": "What is the name of the railway system that uses magnetic levitation to propel trains without touching the track?",
+        "correct": "Maglev",
+        "wrong": ["Monorail", "Funicular", "Rack railway"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Railways",
+        "difficulty": "Hard",
+        "prompt": "What overhead wire arm on an electric train collects power from the catenary cable?",
+        "correct": "Pantograph",
+        "wrong": ["Bogie", "Coupler", "Buffer"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Logistics",
+        "difficulty": "Easy",
+        "prompt": "What does the standard shipping abbreviation 'SKU' stand for?",
+        "correct": "Stock Keeping Unit",
+        "wrong": ["Shipping Key Utility", "Standard Cargo Unit", "Storage Kit Unit"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Logistics",
+        "difficulty": "Medium",
+        "prompt": "What inventory management method ensures the oldest stock is sold or used first?",
+        "correct": "FIFO (First In, First Out)",
+        "wrong": ["LIFO (Last In, First Out)", "JIT (Just In Time)", "EOQ (Economic Order Quantity)"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Logistics",
+        "difficulty": "Hard",
+        "prompt": "What standardized twenty-foot cargo container unit is used to measure ship capacity worldwide?",
+        "correct": "TEU",
+        "wrong": ["FOB", "CIF", "LCL"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Actuarial Science",
+        "difficulty": "Easy",
+        "prompt": "What is the regular payment made by a policyholder to keep an insurance policy active?",
+        "correct": "Premium",
+        "wrong": ["Deductible", "Dividend", "Principal"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Actuarial Science",
+        "difficulty": "Medium",
+        "prompt": "What is the out-of-pocket amount a policyholder pays before insurance coverage kicks in?",
+        "correct": "Deductible",
+        "wrong": ["Surcharge", "Annuity", "Liability"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Actuarial Science",
+        "difficulty": "Hard",
+        "prompt": "What statistical table shows the probability that a person of a given age will die before their next birthday?",
+        "correct": "Mortality table",
+        "wrong": ["Amortization schedule", "Payoff matrix", "Yield curve"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Cybersecurity",
+        "difficulty": "Easy",
+        "prompt": "What type of attack tricks users into revealing passwords by impersonating a trustworthy website or email?",
+        "correct": "Phishing",
+        "wrong": ["DDoS", "Brute force", "Defragmentation"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Cybersecurity",
+        "difficulty": "Medium",
+        "prompt": "What is a security model that assumes no user or device should be trusted automatically inside or outside a network?",
+        "correct": "Zero trust",
+        "wrong": ["Air gap", "Defense in depth", "DMZ"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Cybersecurity",
+        "difficulty": "Hard",
+        "prompt": "What is a software vulnerability that is exploited before the vendor knows about it or releases a patch?",
+        "correct": "Zero-day vulnerability",
+        "wrong": ["SQL injection", "Buffer overflow", "Man-in-the-middle"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Game Theory",
+        "difficulty": "Easy",
+        "prompt": "What is a situation where one player's gain exactly equals another player's loss?",
+        "correct": "Zero-sum game",
+        "wrong": ["Cooperative game", "Repeated game", "Auction game"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Game Theory",
+        "difficulty": "Medium",
+        "prompt": "Which famous scenario shows two suspects who might both betray each other even though cooperating would yield a better mutual outcome?",
+        "correct": "Prisoner's dilemma",
+        "wrong": ["Trolley problem", "Monty Hall problem", "Ship of Theseus"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Game Theory",
+        "difficulty": "Hard",
+        "prompt": "What state occurs when no player can improve their outcome by unilaterally changing their own strategy?",
+        "correct": "Nash equilibrium",
+        "wrong": ["Pareto frontier", "Minimax theorem", "Saddle point"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Logic",
+        "difficulty": "Easy",
+        "prompt": "What logical fallacy attacks the person making an argument instead of the argument itself?",
+        "correct": "Ad hominem",
+        "wrong": ["Straw man", "Red herring", "False dilemma"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Logic",
+        "difficulty": "Medium",
+        "prompt": "What is a deductive argument consisting of two premises and a conclusion, such as 'All men are mortal; Socrates is a man; therefore Socrates is mortal'?",
+        "correct": "Syllogism",
+        "wrong": ["Paradox", "Tautology", "Analogy"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Logic",
+        "difficulty": "Hard",
+        "prompt": "What valid rule of inference has the form: if P implies Q, and Q is false, then P is false?",
+        "correct": "Modus tollens",
+        "wrong": ["Modus ponens", "Affirming the consequent", "Circular reasoning"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Rhetoric",
+        "difficulty": "Easy",
+        "prompt": "In Aristotle's rhetoric, which appeal relies on emotion?",
+        "correct": "Pathos",
+        "wrong": ["Ethos", "Logos", "Kairos"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Rhetoric",
+        "difficulty": "Medium",
+        "prompt": "What figure of speech deliberately exaggerates for emphasis, such as 'I told you a million times'?",
+        "correct": "Hyperbole",
+        "wrong": ["Litotes", "Metonymy", "Alliteration"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Rhetoric",
+        "difficulty": "Hard",
+        "prompt": "What rhetorical device repeats a word or phrase at the beginning of successive clauses?",
+        "correct": "Anaphora",
+        "wrong": ["Chiasmus", "Epistrophe", "Asyndeton"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Ergonomics",
+        "difficulty": "Easy",
+        "prompt": "At what approximate angle should your elbows ideally be bent when typing at a desk?",
+        "correct": "90 degrees",
+        "wrong": ["45 degrees", "135 degrees", "180 degrees"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Ergonomics",
+        "difficulty": "Medium",
+        "prompt": "What guideline recommends looking at an object 20 feet away for 20 seconds every 20 minutes of screen work?",
+        "correct": "20-20-20 rule",
+        "wrong": ["80-20 rule", "50-30-20 rule", "10-10-10 rule"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Ergonomics",
+        "difficulty": "Hard",
+        "prompt": "What nerve is compressed at the wrist in carpal tunnel syndrome?",
+        "correct": "Median nerve",
+        "wrong": ["Ulnar nerve", "Radial nerve", "Sciatic nerve"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Acrobatics",
+        "difficulty": "Easy",
+        "prompt": "What apparatus in circus arts consists of a short horizontal bar suspended by two ropes or cables?",
+        "correct": "Trapeze",
+        "wrong": ["Pommel horse", "Tightrope", "Trampoline"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Acrobatics",
+        "difficulty": "Medium",
+        "prompt": "In gymnastics, what is a 360-degree backward flip executed in midair called?",
+        "correct": "Back tuck (or backflip)",
+        "wrong": ["Cartwheel", "Round-off", "Handspring"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Acrobatics",
+        "difficulty": "Hard",
+        "prompt": "What is the tightrope walking pole primarily used to increase?",
+        "correct": "Moment of inertia",
+        "wrong": ["Forward velocity", "Friction on the wire", "Air resistance"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Origami & Paper",
+        "difficulty": "Easy",
+        "prompt": "Which traditional origami figure is commonly folded as a symbol of peace and hope?",
+        "correct": "Paper crane",
+        "wrong": ["Paper dragon", "Paper lotus", "Paper frog"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Origami & Paper",
+        "difficulty": "Medium",
+        "prompt": "What is the Japanese term for the art of paper cutting, as opposed to paper folding?",
+        "correct": "Kirigami",
+        "wrong": ["Ikebana", "Kintsugi", "Washi"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Origami & Paper",
+        "difficulty": "Hard",
+        "prompt": "Which type of fold reverses a crease into a peak pointing toward the folder?",
+        "correct": "Mountain fold",
+        "wrong": ["Valley fold", "Pleat fold", "Squash fold"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Radio",
+        "difficulty": "Easy",
+        "prompt": "What does 'FM' stand for in radio broadcasting?",
+        "correct": "Frequency Modulation",
+        "wrong": ["Field Magnetism", "Fast Messaging", "Frequency Meter"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Radio",
+        "difficulty": "Medium",
+        "prompt": "In the NATO phonetic alphabet, what word represents the letter 'K'?",
+        "correct": "Kilo",
+        "wrong": ["King", "Kappa", "Kestrel"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Radio",
+        "difficulty": "Hard",
+        "prompt": "Which layer of Earth's upper atmosphere reflects shortwave radio signals over long distances?",
+        "correct": "Ionosphere",
+        "wrong": ["Troposphere", "Stratosphere", "Ozone layer"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Archery",
+        "difficulty": "Easy",
+        "prompt": "What is the container used by an archer to hold arrows called?",
+        "correct": "Quiver",
+        "wrong": ["Sheath", "Holster", "Scabbard"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Archery",
+        "difficulty": "Medium",
+        "prompt": "What are the feathers or plastic vanes at the back of an arrow called?",
+        "correct": "Fletching",
+        "wrong": ["Nock", "Crest", "Broadhead"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Archery",
+        "difficulty": "Hard",
+        "prompt": "What is the phenomenon where an arrow bends slightly around the bow handle upon release?",
+        "correct": "Archer's paradox",
+        "wrong": ["Magnus effect", "Gyroscopic precession", "Torque drift"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Martial Arts",
+        "difficulty": "Easy",
+        "prompt": "Which Japanese martial art translates to 'empty hand'?",
+        "correct": "Karate",
+        "wrong": ["Judo", "Aikido", "Kendo"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Martial Arts",
+        "difficulty": "Medium",
+        "prompt": "Which Korean martial art is famous for its high, spinning kicks and is an Olympic sport?",
+        "correct": "Taekwondo",
+        "wrong": ["Hapkido", "Muay Thai", "Capoeira"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Martial Arts",
+        "difficulty": "Hard",
+        "prompt": "Which Brazilian martial art blends acrobatics, music, and dance-like fighting movements?",
+        "correct": "Capoeira",
+        "wrong": ["Savate", "Krav Maga", "Sambo"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Perfumery",
+        "difficulty": "Easy",
+        "prompt": "What are the light scents you smell first immediately after spraying a perfume called?",
+        "correct": "Top notes",
+        "wrong": ["Base notes", "Heart notes", "Dry down"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Perfumery",
+        "difficulty": "Medium",
+        "prompt": "Which rare aromatic substance produced in the digestive system of sperm whales was historically prized in luxury perfumes?",
+        "correct": "Ambergris",
+        "wrong": ["Myrrh", "Frankincense", "Bergamot"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Perfumery",
+        "difficulty": "Hard",
+        "prompt": "Which perfume concentration typically contains the highest percentage of aromatic oils?",
+        "correct": "Extrait de parfum",
+        "wrong": ["Eau de parfum", "Eau de toilette", "Eau de cologne"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Beekeeping",
+        "difficulty": "Easy",
+        "prompt": "What geometric shape do honeybees use for the cells of their honeycomb?",
+        "correct": "Hexagon",
+        "wrong": ["Octagon", "Pentagon", "Square"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Beekeeping",
+        "difficulty": "Medium",
+        "prompt": "What is the figure-eight movement honeybees perform to tell hive mates the direction and distance to flowers?",
+        "correct": "Waggle dance",
+        "wrong": ["Swarm loop", "Drone march", "Forage trail"],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Beekeeping",
+        "difficulty": "Hard",
+        "prompt": "What nutrient-rich secretion is fed exclusively to larvae destined to become queen bees?",
+        "correct": "Royal jelly",
+        "wrong": ["Propolis", "Bee bread", "Comb wax"],
+        "source_url": null,
+        "source_license": "original"
     }
 ]

@@ -25,9 +25,9 @@ afterEach (() => {
 });
 
 //starts a real server
-async function startServer(breakService=false) {
+async function startServer(breakService=false, seed =rows) {
     const db = openDatabase();
-    insertQuestions(db, rows, 'live');
+    insertQuestions(db, seed, 'live');
     const service = createSoloService({db});
     if (breakService) {
         service.start = () => {
@@ -88,6 +88,24 @@ describe('POST /api/solo', () => {
       status: 404,
       body: { error: 'no_questions' },
     });
+  });
+
+  it ('makes a game with the number of questions asked for', async () => {
+    const eight = Array.from({length: 8}, (_, index) => ({ ...rows[0]!, prompt: `Question ${index}?`}));
+    const send = await startServer(false, eight);
+    const {status, body} = await send ('POST', '/api/solo', {count: 5});
+    expect(status).toBe(201);
+    expect(body.totalQuestions).toBe(5);
+  });
+
+  it('answers 400 to a number of questions we do not offer', async () => {
+    const send = await startServer();
+    for (const count of [0, 7, 1_000_000, '10']) {
+      expect(await send('POST', '/api/solo', {count})).toEqual({
+        status: 400,
+        body: {error: 'bad_request'},
+      });
+    }
   });
 });
 

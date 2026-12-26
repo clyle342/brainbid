@@ -10,6 +10,7 @@ import type {
   SoloService,
   StartResult,
 } from '../src/solo/soloService';
+import { GAME_LENGTHS } from '../src/engine';
 
 type Reason = Extract <
 StartResult | AnswerResult | NextResult | ResultsResult,
@@ -26,7 +27,10 @@ const STATUS_FOR: Record <Reason, number> = {
     not_finished: 409,
 }
 
-const startBody = z.object({topics: z.array(z.string()).max(100).optional() });
+const startBody = z.object({
+  topics: z.array(z.string()).max(100).optional(),
+  count: z.number().refine((n) => GAME_LENGTHS.includes(n)).optional(),
+});
 const answerBody = z.object ({questionId: z.string(), optionId: z.string().nullable() });
 
 function refuse (res: Response, reason: Reason) {
@@ -49,7 +53,7 @@ export function createApp ({db, service}: {db: Db; service: SoloService}) {
     const body = startBody.safeParse(req.body);
     if (!body.success) return badRequest(res);
 
-    const result = service.start(body.data.topics);
+    const result = service.start(body.data.topics, body.data.count);
     if (!result.ok) return refuse(res, result.reason);
     res.status(201).json(result.step);
     });

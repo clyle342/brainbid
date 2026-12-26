@@ -15,26 +15,26 @@ afterEach(() => {
 describe('startGame', () => {
   it('sends the chosen topics to the server', async () => {
     const fake = fakeFetch(201, '{}');
-    await startGame(['Music']);
+    await startGame(['Music'], 5);
     const [path, options] = fake.mock.calls[0]!;
     expect(path).toBe('/api/solo');
     expect(options?.method).toBe('POST');
-    expect(options?.body).toBe('{"topics":["Music"]}');
+    expect(options?.body).toBe('{"topics":["Music"],"count":5}');
   });
 
   it('throws the reason when the server refuses', async () => {
     fakeFetch(404, '{"error":"no_questions"}');
-    await expect(startGame(['Cooking'])).rejects.toThrow('no_questions');
+    await expect(startGame(['Cooking'], 10)).rejects.toThrow('no_questions');
   });
 
   it('throws a clear reason when the server is not running', async () => {
     fakeFetch(500, '');
-    await expect(startGame([])).rejects.toThrow('server_unreachable');
+    await expect(startGame([], 10)).rejects.toThrow('server_unreachable');
   });
 
   it('throws a clear reason when the reply is a web page instead of JSON', async () => {
     fakeFetch(200, '<!doctype html>');
-    await expect(startGame([])).rejects.toThrow('server_unreachable');
+    await expect(startGame([], 10)).rejects.toThrow('server_unreachable');
   });
 });
 

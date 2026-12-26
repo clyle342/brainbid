@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { countQuestions, toggleTopic } from './topics';
+import { countQuestions, toggleTopic, gameLength } from './topics';
 
 describe('toggleTopic', () => {
   it('adds a missing topic', () => {
@@ -34,5 +34,20 @@ describe('countQuestions', () => {
 
   it('counts only selected topics', () => {
     expect(countQuestions(topics, ['science'])).toBe(6);
+  });
+});
+
+describe('gameLength', () => {
+  const topics = [
+    { topic: 'history', count: 4 },
+    { topic: 'science', count: 6 },
+  ];
+
+  it('is the number the player wants when there are enough questions', () => {
+    expect(gameLength(topics, [], 5)).toBe(5);
+  });
+
+  it('is shorter when the topics do not have enough questions', () => {
+    expect(gameLength(topics, ['history'], 10)).toBe(4);
   });
 });

@@ -31,8 +31,8 @@ function App() {
     }
   }
 
-  function handleStart(selected: string[]) {
-    run(async () => setStep(await startGame(selected)));
+  function handleStart(selected: string[], count: number) {
+    run(async () => setStep(await startGame(selected, count)));
   }
 
   function handleAnswer(question: QuestionStep, optionId: string | null) {

@@ -4,6 +4,7 @@ import { buildGameQuestion } from '../db/gameQuestion';
 import type { GameQuestion, PublicQuestion } from '../db/gameQuestion';
 import { getQuestions } from '../db/questions';
 import {
+  QUESTIONS_PER_GAME,
   TIME_LIMIT_MS,
   createGame,
   createPlayer,
@@ -134,9 +135,9 @@ export function createSoloService(options: SoloServiceOptions) {
   }
 
   // An empty topic list means "all topics".
-  function start(topics: string[] = []): StartResult {
+  function start(topics: string[] = [], count: number = QUESTIONS_PER_GAME): StartResult {
     const candidates = getQuestions(db, { status: 'live', topics });
-    const questions = selectQuestions(candidates, { random }).map((row) => buildGameQuestion(row, random));
+    const questions = selectQuestions(candidates, { count, random }).map((row) => buildGameQuestion(row, random));
 
     const first = questions[0];
     if (first === undefined) return { ok: false, reason: 'no_questions' };

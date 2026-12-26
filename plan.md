@@ -121,7 +121,7 @@ Wait for answers
    |-- everyone answered OR timer ended? -- no --> keep waiting
    | yes
    v
-Score each player (correct and on time = 100, otherwise 0)| 2026-12-25 | Players will choose the number of questions (after B2.2) | More flexible games; 10 stays the default |
+Score each player (correct and on time = 100, otherwise 0)
    |
    v
 Send reveal: correct option, points, current ranking (5 seconds)
@@ -239,10 +239,10 @@ CREATE TABLE reports (
 ## 8. Milestones
 
 - [x] **0. Project setup:** repo, server and client folders
-- [ ] **1. Game engine and logic tests**
+- [x] **1. Game engine and logic tests**
 - [ ] **2. Questions and database:** import script, 1,000+ staged questions
-- [ ] **3. Question selection:** no repeats, topics respected, no more than 2 in a row from one topic, shuffled options
-- [ ] **4. Solo game in the browser**
+- [x] **3. Question selection:** no repeats, topics respected, no more than 2 in a row from one topic, shuffled options
+- [x] **4. Solo game in the browser**
 - [ ] **5. Results screen:** ranking and accuracy per topic
 - [ ] **6. Rooms and real-time multiplayer**
 - [ ] **7. Polish and safety:** Report button, error messages, mobile layout, attribution page, privacy notice, terms
@@ -273,6 +273,7 @@ Read these at the start of every session.
 | 2026-12-14 | Knowledge Test mode first, Confidence Auction later | Proves the core idea first. The engine is designed so modes can be added as rulesets. |
 | 2026-12-14 | Scoring uses `timeTakenMs`, not a separate late flag | One source of truth for lateness |
 | 2026-12-14 | Late answers are recorded but score 0 and add no time | Keeps the tie-break fair |
+| 2026-12-25 | Players will choose the number of questions (after B2.2) | More flexible games; 10 stays the default |
 
 ## 11. Glossary
 
@@ -302,7 +303,7 @@ After every stage, write a 5-line decision record here: what I built, what I rej
 
 ## 13. Current status
 
-- Last completed: Milestone 2
-- Working on: Milestone 2.2 (game engine)
-- Next: Milestone 3 (questions and database)
+- Last completed: Milestone 4 (solo game in the browser)
+- Working on: Milestone 5 (results screen with accuracy per topic)
+- Next: Milestone 6 (rooms and multiplayer). Milestone 2 still needs more questions.
 - Open questions: final game name, hosting choice

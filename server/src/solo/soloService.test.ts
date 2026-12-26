@@ -127,6 +127,22 @@ describe('start', () => {
     expect(new Set(ids).size).toBe(50);
     for (const id of ids) expect(id).toMatch(/^[0-9a-f]{64}$/);
   });
+
+  it ('makes the game as long as the player asked', () => {
+    const {service} = setup();
+    for (const count of [5, 15]) {
+      const result = service.start([], count);
+      if (!result.ok) throw new Error (result.reason);
+      expect (result.step.totalQuestions).toBe(count);
+    }
+  });
+
+  it ('makes a shorter game when the player asks for more than there is', () => {
+    const {service} =setup(seedRows('Technology', 3));
+    const result = service.start([], 20);
+    if (!result.ok) throw new Error(result.reason);
+    expect (result.step.totalQuestions).toBe(3);
+  });
 });
 
 describe('answer', () => {
