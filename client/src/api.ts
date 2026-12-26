@@ -1,4 +1,4 @@
-import type { QuestionStep, TopicCount } from "./types";
+import type { QuestionStep, Reveal, SoloResults, TopicCount } from "./types";
 
 async function request <T>(path: string, options?: RequestInit): Promise<T> {
     const response = await fetch (path, options);
@@ -17,4 +17,17 @@ export function startGame (topics: string[]): Promise<QuestionStep> {
         headers: {"Content-Type": 'application/json'},
         body: JSON.stringify({topics})
     });
+}
+
+//optionId is null when the player rans out of time
+export function sendAnswer(gameId: string, questionId: string, optionId: string | null): Promise<Reveal> {
+    return request (`/api/solo/${gameId}/answer`, {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({questionId, optionId}),
+    });
+}
+
+export function nextStep (gameId: string): Promise<QuestionStep | SoloResults> {
+    return request (`/api/solo/${gameId}/next`, {method: 'POST'})
 }

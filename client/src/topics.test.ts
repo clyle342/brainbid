@@ -14,6 +14,12 @@ describe('toggleTopic', () => {
       'science',
     ]);
   });
+
+    it('does not change the list it was given', () => {
+    const selected = ['history'];
+    toggleTopic(selected, 'science');
+    expect(selected).toEqual(['history']);
+  });
 });
 
 describe('countQuestions', () => {
