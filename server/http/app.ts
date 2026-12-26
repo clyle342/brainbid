@@ -28,7 +28,7 @@ const STATUS_FOR: Record <Reason, number> = {
 }
 
 const startBody = z.object({
-  topics: z.array(z.string()).max(100).optional(),
+    topics: z.array(z.string()).max(100).optional(),
   count: z.number().refine((n) => GAME_LENGTHS.includes(n)).optional(),
 });
 const answerBody = z.object ({questionId: z.string(), optionId: z.string().nullable() });

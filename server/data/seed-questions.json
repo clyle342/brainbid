@@ -4,7 +4,11 @@
         "difficulty": "Easy",
         "prompt": "What is the capital of Kenya?",
         "correct": "Nairobi",
-        "wrong": ["Mombasa", "Kisumu", "Nakuru"],
+        "wrong": [
+            "Mombasa",
+            "Kisumu",
+            "Nakuru"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -13,7 +17,11 @@
         "difficulty": "Medium",
         "prompt": "Which river is the longest in Africa?",
         "correct": "Nile River",
-        "wrong": ["Congo River", "Niger River", "Zambezi River"],
+        "wrong": [
+            "Congo River",
+            "Niger River",
+            "Zambezi River"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -22,16 +30,24 @@
         "difficulty": "Hard",
         "prompt": "What is the highest mountain in Africa?",
         "correct": "Mount Kilimanjaro",
-        "wrong": ["Mount Kenya", "Mount Elgon", "Mount Meru"],
+        "wrong": [
+            "Mount Kenya",
+            "Mount Elgon",
+            "Mount Meru"
+        ],
         "source_url": null,
         "source_license": "original"
     },
     {
         "topic": "Science",
-        "difficulty": "Easy",  
+        "difficulty": "Easy",
         "prompt": "Which gas do plants absorb from the atmosphere during photosynthesis?",
         "correct": "Carbon Dioxide",
-        "wrong": ["Oxygen", "Nitrogen", "Hydrogen"],
+        "wrong": [
+            "Oxygen",
+            "Nitrogen",
+            "Hydrogen"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -40,16 +56,24 @@
         "difficulty": "Medium",
         "prompt": "What is the chemical symbol for gold?",
         "correct": "Au",
-        "wrong": ["Ag", "Gd", "Pb"],
+        "wrong": [
+            "Ag",
+            "Gd",
+            "Pb"
+        ],
         "source_url": null,
         "source_license": "original"
     },
     {
-    "topic": "Science",
+        "topic": "Science",
         "difficulty": "Hard",
         "prompt": "What is the powerhouse of the cell?",
         "correct": "Mitochondria",
-        "wrong": ["Nucleus", "Ribosome", "Endoplasmic Reticulum"],
+        "wrong": [
+            "Nucleus",
+            "Ribosome",
+            "Endoplasmic Reticulum"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -58,7 +82,11 @@
         "difficulty": "Easy",
         "prompt": "In which year did the Titanic sink?",
         "correct": "1912",
-        "wrong": ["1905", "1920", "1910"],
+        "wrong": [
+            "1905",
+            "1920",
+            "1910"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -67,86 +95,128 @@
         "difficulty": "Medium",
         "prompt": "Who was the first President of the United States?",
         "correct": "George Washington",
-        "wrong": ["John Adams", "Thomas Jefferson", "James Madison"],
+        "wrong": [
+            "John Adams",
+            "Thomas Jefferson",
+            "James Madison"
+        ],
         "source_url": null,
         "source_license": "original"
     },
-{
-    "topic": "History",
+    {
+        "topic": "History",
         "difficulty": "Hard",
         "prompt": "Which ancient civilization built the Machu Picchu?",
         "correct": "Inca",
-        "wrong": ["Maya", "Aztec", "Olmec"],
+        "wrong": [
+            "Maya",
+            "Aztec",
+            "Olmec"
+        ],
         "source_url": null,
         "source_license": "original"
-},
-{"topic": "Literature",
+    },
+    {
+        "topic": "Literature",
         "difficulty": "Easy",
         "prompt": "Who wrote 'Romeo and Juliet'?",
         "correct": "William Shakespeare",
-        "wrong": ["Charles Dickens", "Jane Austen", "Mark Twain"],
+        "wrong": [
+            "Charles Dickens",
+            "Jane Austen",
+            "Mark Twain"
+        ],
         "source_url": null,
         "source_license": "original"
     },
-{
-    "topic": "Music",
+    {
+        "topic": "Music",
         "difficulty": "Medium",
         "prompt": "Which composer wrote Symphony No. 5 in C minor, Op. 67?",
         "correct": "Ludwig van Beethoven",
-        "wrong": ["Wolfgang Amadeus Mozart", "Johann Sebastian Bach", "Franz Schubert"],
-        "source_url": null,
-        "source_license": "original"
-},
-{
-    "topic": "Music",
-        "difficulty": "Hard",
-        "prompt": "Which band released the album 'Dark Side of the Moon'?",
-        "correct": "Pink Floyd",
-        "wrong": ["The Beatles", "Led Zeppelin", "Queen"],
-        "source_url": null,
-        "source_license": "original"
-},
-{"topic": "Music",
-        "difficulty": "Easy",
-        "prompt": "Which musical instrument has keys, pedals, and strings?",
-        "correct": "Piano",
-        "wrong": ["Guitar", "Violin", "Flute"],
+        "wrong": [
+            "Wolfgang Amadeus Mozart",
+            "Johann Sebastian Bach",
+            "Franz Schubert"
+        ],
         "source_url": null,
         "source_license": "original"
     },
-{
-    "topic": "Sports",
+    {
+        "topic": "Music",
+        "difficulty": "Hard",
+        "prompt": "Which band released the album 'Dark Side of the Moon'?",
+        "correct": "Pink Floyd",
+        "wrong": [
+            "The Beatles",
+            "Led Zeppelin",
+            "Queen"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Music",
+        "difficulty": "Easy",
+        "prompt": "Which musical instrument has keys, pedals, and strings?",
+        "correct": "Piano",
+        "wrong": [
+            "Guitar",
+            "Violin",
+            "Flute"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Sports",
         "difficulty": "Medium",
         "prompt": "Which country won the FIFA World Cup in 2018?",
         "correct": "France",
-        "wrong": ["Croatia", "Brazil", "Germany"],
+        "wrong": [
+            "Croatia",
+            "Brazil",
+            "Germany"
+        ],
         "source_url": null,
         "source_license": "original"
-},
-{
-    "topic": "Sports",
+    },
+    {
+        "topic": "Sports",
         "difficulty": "Hard",
         "prompt": "In which sport would you perform a 'slam dunk'?",
         "correct": "Basketball",
-        "wrong": ["Volleyball", "Tennis", "Soccer"],
+        "wrong": [
+            "Volleyball",
+            "Tennis",
+            "Soccer"
+        ],
         "source_url": null,
         "source_license": "original"
-},
-{
-    "topic": "Technology",
+    },
+    {
+        "topic": "Technology",
         "difficulty": "Medium",
         "prompt": "What does 'HTTP' stand for?",
         "correct": "HyperText Transfer Protocol",
-        "wrong": ["HyperText Transmission Protocol", "High Transfer Text Protocol", "Hyperlink Transfer Protocol"],
+        "wrong": [
+            "HyperText Transmission Protocol",
+            "High Transfer Text Protocol",
+            "Hyperlink Transfer Protocol"
+        ],
         "source_url": null,
         "source_license": "original"
-},
+    },
     {
         "topic": "Geography",
         "difficulty": "Easy",
         "prompt": "Which ocean is the largest on Earth?",
         "correct": "Pacific Ocean",
-        "wrong": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean"],
+        "wrong": [
+            "Atlantic Ocean",
+            "Indian Ocean",
+            "Arctic Ocean"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -155,7 +225,11 @@
         "difficulty": "Medium",
         "prompt": "Which country has the largest land area in the world?",
         "correct": "Russia",
-        "wrong": ["Canada", "China", "United States"],
+        "wrong": [
+            "Canada",
+            "China",
+            "United States"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -164,7 +238,11 @@
         "difficulty": "Hard",
         "prompt": "What is the capital city of Ethiopia?",
         "correct": "Addis Ababa",
-        "wrong": ["Asmara", "Mogadishu", "Khartoum"],
+        "wrong": [
+            "Asmara",
+            "Mogadishu",
+            "Khartoum"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -173,7 +251,11 @@
         "difficulty": "Easy",
         "prompt": "Which planet is known as the Red Planet?",
         "correct": "Mars",
-        "wrong": ["Venus", "Jupiter", "Mercury"],
+        "wrong": [
+            "Venus",
+            "Jupiter",
+            "Mercury"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -182,7 +264,11 @@
         "difficulty": "Medium",
         "prompt": "How many bones are in the adult human body?",
         "correct": "206",
-        "wrong": ["186", "212", "224"],
+        "wrong": [
+            "186",
+            "212",
+            "224"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -191,7 +277,11 @@
         "difficulty": "Hard",
         "prompt": "What is the hardest naturally occurring mineral on Earth?",
         "correct": "Diamond",
-        "wrong": ["Quartz", "Corundum", "Topaz"],
+        "wrong": [
+            "Quartz",
+            "Corundum",
+            "Topaz"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -200,7 +290,11 @@
         "difficulty": "Easy",
         "prompt": "In which year did Kenya gain independence?",
         "correct": "1963",
-        "wrong": ["1957", "1960", "1966"],
+        "wrong": [
+            "1957",
+            "1960",
+            "1966"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -209,7 +303,11 @@
         "difficulty": "Medium",
         "prompt": "Who was the first woman to win a Nobel Prize?",
         "correct": "Marie Curie",
-        "wrong": ["Rosalind Franklin", "Ada Lovelace", "Florence Nightingale"],
+        "wrong": [
+            "Rosalind Franklin",
+            "Ada Lovelace",
+            "Florence Nightingale"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -218,7 +316,11 @@
         "difficulty": "Hard",
         "prompt": "In what year did the Berlin Wall fall?",
         "correct": "1989",
-        "wrong": ["1985", "1991", "1987"],
+        "wrong": [
+            "1985",
+            "1991",
+            "1987"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -227,7 +329,11 @@
         "difficulty": "Medium",
         "prompt": "Who wrote the novel 'Things Fall Apart'?",
         "correct": "Chinua Achebe",
-        "wrong": ["Ngugi wa Thiong'o", "Wole Soyinka", "Ben Okri"],
+        "wrong": [
+            "Ngugi wa Thiong'o",
+            "Wole Soyinka",
+            "Ben Okri"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -236,7 +342,11 @@
         "difficulty": "Hard",
         "prompt": "Which dystopian novel features the totalitarian state of Oceania and Big Brother?",
         "correct": "1984",
-        "wrong": ["Brave New World", "Fahrenheit 451", "Animal Farm"],
+        "wrong": [
+            "Brave New World",
+            "Fahrenheit 451",
+            "Animal Farm"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -245,7 +355,11 @@
         "difficulty": "Easy",
         "prompt": "Who is the author of the Harry Potter book series?",
         "correct": "J.K. Rowling",
-        "wrong": ["Suzanne Collins", "Rick Riordan", "C.S. Lewis"],
+        "wrong": [
+            "Suzanne Collins",
+            "Rick Riordan",
+            "C.S. Lewis"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -254,7 +368,11 @@
         "difficulty": "Easy",
         "prompt": "How many strings does a standard acoustic guitar have?",
         "correct": "6",
-        "wrong": ["4", "5", "8"],
+        "wrong": [
+            "4",
+            "5",
+            "8"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -263,7 +381,11 @@
         "difficulty": "Medium",
         "prompt": "Which artist released the album 'Thriller' in 1982?",
         "correct": "Michael Jackson",
-        "wrong": ["Prince", "Stevie Wonder", "Lionel Richie"],
+        "wrong": [
+            "Prince",
+            "Stevie Wonder",
+            "Lionel Richie"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -272,7 +394,11 @@
         "difficulty": "Hard",
         "prompt": "What does the musical term 'forte' indicate?",
         "correct": "Loud",
-        "wrong": ["Soft", "Fast", "Slow"],
+        "wrong": [
+            "Soft",
+            "Fast",
+            "Slow"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -281,7 +407,11 @@
         "difficulty": "Easy",
         "prompt": "How many players from one team are on the field at a time in soccer?",
         "correct": "11",
-        "wrong": ["9", "10", "12"],
+        "wrong": [
+            "9",
+            "10",
+            "12"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -290,7 +420,11 @@
         "difficulty": "Medium",
         "prompt": "Which country has won the most FIFA World Cup titles?",
         "correct": "Brazil",
-        "wrong": ["Germany", "Italy", "Argentina"],
+        "wrong": [
+            "Germany",
+            "Italy",
+            "Argentina"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -299,7 +433,11 @@
         "difficulty": "Hard",
         "prompt": "Who was the first Kenyan woman to win an Olympic gold medal?",
         "correct": "Pamela Jelimo",
-        "wrong": ["Faith Kipyegon", "Vivian Cheruiyot", "Catherine Ndereba"],
+        "wrong": [
+            "Faith Kipyegon",
+            "Vivian Cheruiyot",
+            "Catherine Ndereba"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -308,7 +446,11 @@
         "difficulty": "Easy",
         "prompt": "What does 'CPU' stand for in computing?",
         "correct": "Central Processing Unit",
-        "wrong": ["Computer Personal Unit", "Central Power Utility", "Core Program Unit"],
+        "wrong": [
+            "Computer Personal Unit",
+            "Central Power Utility",
+            "Core Program Unit"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -317,7 +459,11 @@
         "difficulty": "Hard",
         "prompt": "Which programming language is primarily used to style web pages?",
         "correct": "CSS",
-        "wrong": ["HTML", "SQL", "Python"],
+        "wrong": [
+            "HTML",
+            "SQL",
+            "Python"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -326,7 +472,11 @@
         "difficulty": "Easy",
         "prompt": "In Greek mythology, who is the god of the sea?",
         "correct": "Poseidon",
-        "wrong": ["Zeus", "Hades", "Apollo"],
+        "wrong": [
+            "Zeus",
+            "Hades",
+            "Apollo"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -335,7 +485,11 @@
         "difficulty": "Medium",
         "prompt": "What is the name of the hammer wielded by the Norse god Thor?",
         "correct": "Mjolnir",
-        "wrong": ["Gungnir", "Stormbreaker", "Excalibur"],
+        "wrong": [
+            "Gungnir",
+            "Stormbreaker",
+            "Excalibur"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -344,7 +498,11 @@
         "difficulty": "Hard",
         "prompt": "In Egyptian mythology, which god has the head of a jackal?",
         "correct": "Anubis",
-        "wrong": ["Horus", "Set", "Thoth"],
+        "wrong": [
+            "Horus",
+            "Set",
+            "Thoth"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -353,7 +511,11 @@
         "difficulty": "Easy",
         "prompt": "What is the main ingredient in traditional guacamole?",
         "correct": "Avocado",
-        "wrong": ["Tomato", "Lime", "Cucumber"],
+        "wrong": [
+            "Tomato",
+            "Lime",
+            "Cucumber"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -362,7 +524,11 @@
         "difficulty": "Medium",
         "prompt": "Which country is the origin of the dish 'paella'?",
         "correct": "Spain",
-        "wrong": ["Italy", "Portugal", "Mexico"],
+        "wrong": [
+            "Italy",
+            "Portugal",
+            "Mexico"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -371,7 +537,11 @@
         "difficulty": "Hard",
         "prompt": "Which spice is derived from the dried stigmas of a crocus flower and is the most expensive by weight?",
         "correct": "Saffron",
-        "wrong": ["Cardamom", "Vanilla", "Turmeric"],
+        "wrong": [
+            "Cardamom",
+            "Vanilla",
+            "Turmeric"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -380,7 +550,11 @@
         "difficulty": "Easy",
         "prompt": "Which galaxy is Earth located in?",
         "correct": "Milky Way",
-        "wrong": ["Andromeda", "Triangulum", "Whirlpool"],
+        "wrong": [
+            "Andromeda",
+            "Triangulum",
+            "Whirlpool"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -389,7 +563,11 @@
         "difficulty": "Medium",
         "prompt": "Which planet in our solar system has the most prominent ring system?",
         "correct": "Saturn",
-        "wrong": ["Jupiter", "Uranus", "Neptune"],
+        "wrong": [
+            "Jupiter",
+            "Uranus",
+            "Neptune"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -398,7 +576,11 @@
         "difficulty": "Hard",
         "prompt": "What is the boundary around a black hole beyond which nothing, not even light, can escape?",
         "correct": "Event horizon",
-        "wrong": ["Singularity", "Accretion disk", "Photon sphere"],
+        "wrong": [
+            "Singularity",
+            "Accretion disk",
+            "Photon sphere"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -407,7 +589,11 @@
         "difficulty": "Easy",
         "prompt": "Which organ pumps blood throughout the human body?",
         "correct": "Heart",
-        "wrong": ["Lungs", "Liver", "Kidneys"],
+        "wrong": [
+            "Lungs",
+            "Liver",
+            "Kidneys"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -416,7 +602,11 @@
         "difficulty": "Medium",
         "prompt": "What type of blood cell is primarily responsible for fighting infections?",
         "correct": "White blood cells",
-        "wrong": ["Red blood cells", "Platelets", "Plasma"],
+        "wrong": [
+            "Red blood cells",
+            "Platelets",
+            "Plasma"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -425,7 +615,11 @@
         "difficulty": "Hard",
         "prompt": "What is the name of the process by which cells divide to produce two identical daughter cells?",
         "correct": "Mitosis",
-        "wrong": ["Meiosis", "Osmosis", "Diffusion"],
+        "wrong": [
+            "Meiosis",
+            "Osmosis",
+            "Diffusion"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -434,7 +628,11 @@
         "difficulty": "Easy",
         "prompt": "What does 'GDP' stand for in economics?",
         "correct": "Gross Domestic Product",
-        "wrong": ["Global Development Plan", "General Debt Percentage", "Government Deposit Pool"],
+        "wrong": [
+            "Global Development Plan",
+            "General Debt Percentage",
+            "Government Deposit Pool"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -443,7 +641,11 @@
         "difficulty": "Medium",
         "prompt": "What term describes a general increase in prices and a fall in the purchasing value of money?",
         "correct": "Inflation",
-        "wrong": ["Deflation", "Stagflation", "Recession"],
+        "wrong": [
+            "Deflation",
+            "Stagflation",
+            "Recession"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -452,7 +654,11 @@
         "difficulty": "Hard",
         "prompt": "What is the name for a market structure where a single seller dominates the entire market?",
         "correct": "Monopoly",
-        "wrong": ["Oligopoly", "Monopsony", "Cartel"],
+        "wrong": [
+            "Oligopoly",
+            "Monopsony",
+            "Cartel"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -461,7 +667,11 @@
         "difficulty": "Easy",
         "prompt": "What is the name of the fictional African nation in the movie 'Black Panther'?",
         "correct": "Wakanda",
-        "wrong": ["Zamunda", "Genosha", "Latveria"],
+        "wrong": [
+            "Zamunda",
+            "Genosha",
+            "Latveria"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -470,7 +680,11 @@
         "difficulty": "Medium",
         "prompt": "Who directed the 1993 film 'Jurassic Park'?",
         "correct": "Steven Spielberg",
-        "wrong": ["James Cameron", "George Lucas", "Ridley Scott"],
+        "wrong": [
+            "James Cameron",
+            "George Lucas",
+            "Ridley Scott"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -479,7 +693,11 @@
         "difficulty": "Hard",
         "prompt": "Which non-English language film won the Academy Award for Best Picture in 2020?",
         "correct": "Parasite",
-        "wrong": ["Roma", "Crouching Tiger, Hidden Dragon", "Life Is Beautiful"],
+        "wrong": [
+            "Roma",
+            "Crouching Tiger, Hidden Dragon",
+            "Life Is Beautiful"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -488,7 +706,11 @@
         "difficulty": "Easy",
         "prompt": "Which part of the human nervous system includes the brain and spinal cord?",
         "correct": "Central nervous system",
-        "wrong": ["Peripheral nervous system", "Autonomic nervous system", "Somatic nervous system"],
+        "wrong": [
+            "Peripheral nervous system",
+            "Autonomic nervous system",
+            "Somatic nervous system"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -497,7 +719,11 @@
         "difficulty": "Medium",
         "prompt": "Which psychologist is famous for the classical conditioning experiment involving dogs and a bell?",
         "correct": "Ivan Pavlov",
-        "wrong": ["Sigmund Freud", "B.F. Skinner", "Carl Jung"],
+        "wrong": [
+            "Sigmund Freud",
+            "B.F. Skinner",
+            "Carl Jung"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -506,7 +732,11 @@
         "difficulty": "Hard",
         "prompt": "What term describes the mental discomfort experienced when holding two conflicting beliefs or values?",
         "correct": "Cognitive dissonance",
-        "wrong": ["Confirmation bias", "Dunning-Kruger effect", "Placebo effect"],
+        "wrong": [
+            "Confirmation bias",
+            "Dunning-Kruger effect",
+            "Placebo effect"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -515,7 +745,11 @@
         "difficulty": "Easy",
         "prompt": "In which city is the Eiffel Tower located?",
         "correct": "Paris",
-        "wrong": ["London", "Rome", "Berlin"],
+        "wrong": [
+            "London",
+            "Rome",
+            "Berlin"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -524,7 +758,11 @@
         "difficulty": "Medium",
         "prompt": "Which ancient Roman amphitheater is located in the center of Rome?",
         "correct": "The Colosseum",
-        "wrong": ["The Pantheon", "The Acropolis", "Circus Maximus"],
+        "wrong": [
+            "The Pantheon",
+            "The Acropolis",
+            "Circus Maximus"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -533,7 +771,11 @@
         "difficulty": "Hard",
         "prompt": "Which famous Spanish architect designed the Sagrada Familia in Barcelona?",
         "correct": "Antoni Gaudi",
-        "wrong": ["Santiago Calatrava", "Frank Gehry", "Zaha Hadid"],
+        "wrong": [
+            "Santiago Calatrava",
+            "Frank Gehry",
+            "Zaha Hadid"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -542,7 +784,11 @@
         "difficulty": "Easy",
         "prompt": "Who painted the 'Mona Lisa'?",
         "correct": "Leonardo da Vinci",
-        "wrong": ["Michelangelo", "Pablo Picasso", "Vincent van Gogh"],
+        "wrong": [
+            "Michelangelo",
+            "Pablo Picasso",
+            "Vincent van Gogh"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -551,7 +797,11 @@
         "difficulty": "Medium",
         "prompt": "Which art movement is Vincent van Gogh most closely associated with?",
         "correct": "Post-Impressionism",
-        "wrong": ["Cubism", "Surrealism", "Baroque"],
+        "wrong": [
+            "Cubism",
+            "Surrealism",
+            "Baroque"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -560,7 +810,11 @@
         "difficulty": "Hard",
         "prompt": "In which museum is the famous painting 'The Starry Night' permanently housed?",
         "correct": "Museum of Modern Art (MoMA)",
-        "wrong": ["The Louvre", "The Met", "Van Gogh Museum"],
+        "wrong": [
+            "The Louvre",
+            "The Met",
+            "Van Gogh Museum"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -569,7 +823,11 @@
         "difficulty": "Easy",
         "prompt": "Which language has the most native speakers in the world?",
         "correct": "Mandarin Chinese",
-        "wrong": ["English", "Spanish", "Hindi"],
+        "wrong": [
+            "English",
+            "Spanish",
+            "Hindi"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -578,7 +836,11 @@
         "difficulty": "Medium",
         "prompt": "What is the official language of Brazil?",
         "correct": "Portuguese",
-        "wrong": ["Spanish", "French", "Italian"],
+        "wrong": [
+            "Spanish",
+            "French",
+            "Italian"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -587,7 +849,11 @@
         "difficulty": "Hard",
         "prompt": "Which ancient script was deciphered using the Rosetta Stone?",
         "correct": "Egyptian hieroglyphs",
-        "wrong": ["Cuneiform", "Linear B", "Sanskrit"],
+        "wrong": [
+            "Cuneiform",
+            "Linear B",
+            "Sanskrit"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -596,7 +862,11 @@
         "difficulty": "Easy",
         "prompt": "What is the chemical formula for water?",
         "correct": "H2O",
-        "wrong": ["CO2", "NaCl", "O2"],
+        "wrong": [
+            "CO2",
+            "NaCl",
+            "O2"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -605,7 +875,11 @@
         "difficulty": "Medium",
         "prompt": "What is the pH value of pure neutral water at 25°C?",
         "correct": "7",
-        "wrong": ["0", "5", "14"],
+        "wrong": [
+            "0",
+            "5",
+            "14"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -614,7 +888,11 @@
         "difficulty": "Hard",
         "prompt": "Which element is the lightest and most abundant in the universe?",
         "correct": "Hydrogen",
-        "wrong": ["Helium", "Carbon", "Oxygen"],
+        "wrong": [
+            "Helium",
+            "Carbon",
+            "Oxygen"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -623,7 +901,11 @@
         "difficulty": "Easy",
         "prompt": "What is the term for a formal written accusation of a crime?",
         "correct": "Indictment",
-        "wrong": ["Subpoena", "Verdict", "Affidavit"],
+        "wrong": [
+            "Subpoena",
+            "Verdict",
+            "Affidavit"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -632,7 +914,11 @@
         "difficulty": "Medium",
         "prompt": "What does the Latin legal phrase 'pro bono' mean?",
         "correct": "For the public good",
-        "wrong": ["Beyond a doubt", "In good faith", "By the law"],
+        "wrong": [
+            "Beyond a doubt",
+            "In good faith",
+            "By the law"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -641,7 +927,11 @@
         "difficulty": "Easy",
         "prompt": "Which pigment gives plants their green color?",
         "correct": "Chlorophyll",
-        "wrong": ["Melanin", "Carotene", "Hemoglobin"],
+        "wrong": [
+            "Melanin",
+            "Carotene",
+            "Hemoglobin"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -650,7 +940,11 @@
         "difficulty": "Medium",
         "prompt": "What is the process by which water vapor is released from plant leaves?",
         "correct": "Transpiration",
-        "wrong": ["Germination", "Pollination", "Fermentation"],
+        "wrong": [
+            "Germination",
+            "Pollination",
+            "Fermentation"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -659,7 +953,11 @@
         "difficulty": "Easy",
         "prompt": "What is the largest living animal on Earth?",
         "correct": "Blue whale",
-        "wrong": ["Whale shark", "Giant squid", "Orca"],
+        "wrong": [
+            "Whale shark",
+            "Giant squid",
+            "Orca"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -668,7 +966,11 @@
         "difficulty": "Medium",
         "prompt": "How many hearts does an octopus have?",
         "correct": "3",
-        "wrong": ["1", "2", "4"],
+        "wrong": [
+            "1",
+            "2",
+            "4"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -677,7 +979,11 @@
         "difficulty": "Easy",
         "prompt": "Which city is widely considered the home of haute couture?",
         "correct": "Paris",
-        "wrong": ["Milan", "New York", "Tokyo"],
+        "wrong": [
+            "Milan",
+            "New York",
+            "Tokyo"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -686,7 +992,11 @@
         "difficulty": "Medium",
         "prompt": "Which fabric is traditionally produced by the larvae of the mulberry silkworm?",
         "correct": "Silk",
-        "wrong": ["Linen", "Cashmere", "Velvet"],
+        "wrong": [
+            "Linen",
+            "Cashmere",
+            "Velvet"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -695,7 +1005,11 @@
         "difficulty": "Easy",
         "prompt": "Which ancient Greek philosopher was the teacher of Plato?",
         "correct": "Socrates",
-        "wrong": ["Aristotle", "Epicurus", "Pythagoras"],
+        "wrong": [
+            "Aristotle",
+            "Epicurus",
+            "Pythagoras"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -704,7 +1018,11 @@
         "difficulty": "Medium",
         "prompt": "Who wrote the famous philosophical statement 'I think, therefore I am'?",
         "correct": "Rene Descartes",
-        "wrong": ["Immanuel Kant", "John Locke", "Friedrich Nietzsche"],
+        "wrong": [
+            "Immanuel Kant",
+            "John Locke",
+            "Friedrich Nietzsche"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -713,7 +1031,11 @@
         "difficulty": "Easy",
         "prompt": "What is the best-selling video game of all time?",
         "correct": "Minecraft",
-        "wrong": ["Grand Theft Auto V", "Tetris", "Fortnite"],
+        "wrong": [
+            "Grand Theft Auto V",
+            "Tetris",
+            "Fortnite"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -722,7 +1044,11 @@
         "difficulty": "Medium",
         "prompt": "In the 'Super Mario' series, what is the name of Mario's green dinosaur companion?",
         "correct": "Yoshi",
-        "wrong": ["Luigi", "Toad", "Bowser"],
+        "wrong": [
+            "Luigi",
+            "Toad",
+            "Bowser"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -731,7 +1057,11 @@
         "difficulty": "Easy",
         "prompt": "Which car manufacturer produces the 'Mustang'?",
         "correct": "Ford",
-        "wrong": ["Chevrolet", "Dodge", "Toyota"],
+        "wrong": [
+            "Chevrolet",
+            "Dodge",
+            "Toyota"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -740,7 +1070,11 @@
         "difficulty": "Medium",
         "prompt": "Who were the two brothers credited with inventing and flying the world's first successful motor-operated airplane?",
         "correct": "The Wright brothers",
-        "wrong": ["The Lumiere brothers", "The Montgolfier brothers", "The Warner brothers"],
+        "wrong": [
+            "The Lumiere brothers",
+            "The Montgolfier brothers",
+            "The Warner brothers"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -749,7 +1083,11 @@
         "difficulty": "Easy",
         "prompt": "Which vitamin is primarily produced by the human skin when exposed to sunlight?",
         "correct": "Vitamin D",
-        "wrong": ["Vitamin C", "Vitamin A", "Vitamin B12"],
+        "wrong": [
+            "Vitamin C",
+            "Vitamin A",
+            "Vitamin B12"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -758,7 +1096,11 @@
         "difficulty": "Medium",
         "prompt": "What is the normal resting body temperature for an average adult in degrees Celsius?",
         "correct": "37",
-        "wrong": ["35", "39", "40"],
+        "wrong": [
+            "35",
+            "39",
+            "40"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -767,7 +1109,11 @@
         "difficulty": "Easy",
         "prompt": "What is the traditional Japanese art of paper folding called?",
         "correct": "Origami",
-        "wrong": ["Ikebana", "Bonsai", "Kabuki"],
+        "wrong": [
+            "Ikebana",
+            "Bonsai",
+            "Kabuki"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -776,7 +1122,11 @@
         "difficulty": "Easy",
         "prompt": "What does the 'ISO' setting on a camera primarily control?",
         "correct": "Sensor sensitivity to light",
-        "wrong": ["Shutter speed", "Lens focal length", "White balance"],
+        "wrong": [
+            "Shutter speed",
+            "Lens focal length",
+            "White balance"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -785,7 +1135,11 @@
         "difficulty": "Medium",
         "prompt": "What is the term for the pleasing out-of-focus blur in the background of a photograph?",
         "correct": "Bokeh",
-        "wrong": ["Vignette", "Exposure", "Flare"],
+        "wrong": [
+            "Vignette",
+            "Exposure",
+            "Flare"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -794,7 +1148,11 @@
         "difficulty": "Hard",
         "prompt": "Which f-stop number lets in the most light through a camera lens?",
         "correct": "f/1.4",
-        "wrong": ["f/2.8", "f/8", "f/16"],
+        "wrong": [
+            "f/2.8",
+            "f/8",
+            "f/16"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -803,7 +1161,11 @@
         "difficulty": "Easy",
         "prompt": "Which chess piece is allowed to jump over other pieces?",
         "correct": "Knight",
-        "wrong": ["Bishop", "Rook", "Queen"],
+        "wrong": [
+            "Bishop",
+            "Rook",
+            "Queen"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -812,7 +1174,11 @@
         "difficulty": "Medium",
         "prompt": "What is the special move called when the king and a rook move simultaneously?",
         "correct": "Castling",
-        "wrong": ["En passant", "Promotion", "Forking"],
+        "wrong": [
+            "En passant",
+            "Promotion",
+            "Forking"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -821,7 +1187,11 @@
         "difficulty": "Hard",
         "prompt": "What is a position where a player has no legal move and is not in check called?",
         "correct": "Stalemate",
-        "wrong": ["Checkmate", "Perpetual check", "Zugzwang"],
+        "wrong": [
+            "Checkmate",
+            "Perpetual check",
+            "Zugzwang"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -830,7 +1200,11 @@
         "difficulty": "Easy",
         "prompt": "Which type of rock is formed from cooled and solidified magma or lava?",
         "correct": "Igneous",
-        "wrong": ["Sedimentary", "Metamorphic", "Fossiliferous"],
+        "wrong": [
+            "Sedimentary",
+            "Metamorphic",
+            "Fossiliferous"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -839,7 +1213,11 @@
         "difficulty": "Medium",
         "prompt": "Which scale is commonly used to measure the magnitude of earthquakes?",
         "correct": "Richter scale",
-        "wrong": ["Beaufort scale", "Mohs scale", "Saffir-Simpson scale"],
+        "wrong": [
+            "Beaufort scale",
+            "Mohs scale",
+            "Saffir-Simpson scale"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -848,7 +1226,11 @@
         "difficulty": "Hard",
         "prompt": "What is the boundary between the Earth's crust and the mantle called?",
         "correct": "Mohorovicic discontinuity",
-        "wrong": ["Gutenberg discontinuity", "Asthenosphere", "Subduction zone"],
+        "wrong": [
+            "Gutenberg discontinuity",
+            "Asthenosphere",
+            "Subduction zone"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -857,7 +1239,11 @@
         "difficulty": "Easy",
         "prompt": "Which instrument is used to measure atmospheric pressure?",
         "correct": "Barometer",
-        "wrong": ["Anemometer", "Hygrometer", "Thermometer"],
+        "wrong": [
+            "Anemometer",
+            "Hygrometer",
+            "Thermometer"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -866,7 +1252,11 @@
         "difficulty": "Medium",
         "prompt": "What type of cloud is tall, anvil-shaped, and associated with thunderstorms?",
         "correct": "Cumulonimbus",
-        "wrong": ["Cirrus", "Stratus", "Altocumulus"],
+        "wrong": [
+            "Cirrus",
+            "Stratus",
+            "Altocumulus"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -875,7 +1265,11 @@
         "difficulty": "Hard",
         "prompt": "What phenomenon causes moving air in the Northern Hemisphere to deflect to the right?",
         "correct": "Coriolis effect",
-        "wrong": ["Doppler effect", "Greenhouse effect", "Venturi effect"],
+        "wrong": [
+            "Doppler effect",
+            "Greenhouse effect",
+            "Venturi effect"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -884,7 +1278,11 @@
         "difficulty": "Easy",
         "prompt": "In a Caesar cipher, how is a message encrypted?",
         "correct": "Shifting letters by a fixed number",
-        "wrong": ["Reversing the entire sentence", "Replacing words with numbers", "Splitting text into pairs"],
+        "wrong": [
+            "Reversing the entire sentence",
+            "Replacing words with numbers",
+            "Splitting text into pairs"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -893,7 +1291,11 @@
         "difficulty": "Medium",
         "prompt": "What was the name of the German cipher machine cracked by Allied cryptanalysts in World War II?",
         "correct": "Enigma",
-        "wrong": ["Lorenz", "Colossus", "Vigenere"],
+        "wrong": [
+            "Lorenz",
+            "Colossus",
+            "Vigenere"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -902,7 +1304,11 @@
         "difficulty": "Hard",
         "prompt": "Which type of encryption uses a matched public key and private key?",
         "correct": "Asymmetric encryption",
-        "wrong": ["Symmetric encryption", "Hashing", "Steganography"],
+        "wrong": [
+            "Symmetric encryption",
+            "Hashing",
+            "Steganography"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -911,7 +1317,11 @@
         "difficulty": "Easy",
         "prompt": "What is a long speech given by a single character alone on stage called?",
         "correct": "Soliloquy",
-        "wrong": ["Dialogue", "Aside", "Epilogue"],
+        "wrong": [
+            "Dialogue",
+            "Aside",
+            "Epilogue"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -920,7 +1330,11 @@
         "difficulty": "Medium",
         "prompt": "In traditional theater superstition, which Shakespeare play is nicknamed 'The Scottish Play'?",
         "correct": "Macbeth",
-        "wrong": ["Hamlet", "Othello", "King Lear"],
+        "wrong": [
+            "Hamlet",
+            "Othello",
+            "King Lear"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -929,7 +1343,11 @@
         "difficulty": "Easy",
         "prompt": "What component allows a robot to detect light, distance, or temperature?",
         "correct": "Sensor",
-        "wrong": ["Actuator", "Resistor", "Chassis"],
+        "wrong": [
+            "Actuator",
+            "Resistor",
+            "Chassis"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -938,7 +1356,11 @@
         "difficulty": "Medium",
         "prompt": "Which author coined the word 'robot' in the 1920 play 'R.U.R.'?",
         "correct": "Karel Capek",
-        "wrong": ["Isaac Asimov", "Arthur C. Clarke", "Mary Shelley"],
+        "wrong": [
+            "Isaac Asimov",
+            "Arthur C. Clarke",
+            "Mary Shelley"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -947,7 +1369,11 @@
         "difficulty": "Hard",
         "prompt": "What term describes the number of independent ways a robotic arm can move?",
         "correct": "Degrees of freedom",
-        "wrong": ["Inverse kinematics", "Torque ratio", "Payload capacity"],
+        "wrong": [
+            "Inverse kinematics",
+            "Torque ratio",
+            "Payload capacity"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -956,7 +1382,11 @@
         "difficulty": "Easy",
         "prompt": "What is the line at the start of a newspaper article that names its author?",
         "correct": "Byline",
-        "wrong": ["Headline", "Dateline", "Masthead"],
+        "wrong": [
+            "Headline",
+            "Dateline",
+            "Masthead"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -965,7 +1395,11 @@
         "difficulty": "Medium",
         "prompt": "What is the traditional newsroom structure that puts the most important facts in the very first paragraph?",
         "correct": "Inverted pyramid",
-        "wrong": ["Narrative arc", "Hourglass model", "Feature lead"],
+        "wrong": [
+            "Narrative arc",
+            "Hourglass model",
+            "Feature lead"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -974,7 +1408,11 @@
         "difficulty": "Easy",
         "prompt": "What is the deepest known point in Earth's oceans?",
         "correct": "Challenger Deep",
-        "wrong": ["Tonga Trench", "Puerto Rico Trench", "Java Trench"],
+        "wrong": [
+            "Tonga Trench",
+            "Puerto Rico Trench",
+            "Java Trench"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -983,7 +1421,11 @@
         "difficulty": "Medium",
         "prompt": "Which warm ocean current flows from the Gulf of Mexico across the Atlantic toward Western Europe?",
         "correct": "Gulf Stream",
-        "wrong": ["Humboldt Current", "Kuroshio Current", "Benguela Current"],
+        "wrong": [
+            "Humboldt Current",
+            "Kuroshio Current",
+            "Benguela Current"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -992,7 +1434,11 @@
         "difficulty": "Hard",
         "prompt": "What is the ocean layer where water temperature drops most rapidly with depth?",
         "correct": "Thermocline",
-        "wrong": ["Halocline", "Pycnocline", "Abyssal zone"],
+        "wrong": [
+            "Halocline",
+            "Pycnocline",
+            "Abyssal zone"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1001,7 +1447,11 @@
         "difficulty": "Easy",
         "prompt": "What do you call a word that reads the same forwards and backwards, such as 'level'?",
         "correct": "Palindrome",
-        "wrong": ["Anagram", "Homophone", "Oxymoron"],
+        "wrong": [
+            "Anagram",
+            "Homophone",
+            "Oxymoron"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1010,7 +1460,11 @@
         "difficulty": "Medium",
         "prompt": "What is the study of the origin and historical development of words?",
         "correct": "Etymology",
-        "wrong": ["Syntax", "Phonetics", "Morphology"],
+        "wrong": [
+            "Syntax",
+            "Phonetics",
+            "Morphology"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1019,7 +1473,11 @@
         "difficulty": "Hard",
         "prompt": "What is the smallest unit of meaning in a language called?",
         "correct": "Morpheme",
-        "wrong": ["Phoneme", "Grapheme", "Syllable"],
+        "wrong": [
+            "Phoneme",
+            "Grapheme",
+            "Syllable"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1028,7 +1486,11 @@
         "difficulty": "Easy",
         "prompt": "What practice involves growing different crops in the same field in sequential seasons to maintain soil health?",
         "correct": "Crop rotation",
-        "wrong": ["Monoculture", "Slash-and-burn", "Hydroponics"],
+        "wrong": [
+            "Monoculture",
+            "Slash-and-burn",
+            "Hydroponics"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1037,7 +1499,11 @@
         "difficulty": "Medium",
         "prompt": "Which three primary nutrients are represented by the N-P-K numbers on fertilizer bags?",
         "correct": "Nitrogen, Phosphorus, Potassium",
-        "wrong": ["Nickel, Platinum, Krypton", "Nitrogen, Calcium, Potassium", "Sodium, Phosphorus, Iron"],
+        "wrong": [
+            "Nickel, Platinum, Krypton",
+            "Nitrogen, Calcium, Potassium",
+            "Sodium, Phosphorus, Iron"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1046,7 +1512,11 @@
         "difficulty": "Hard",
         "prompt": "What is the method of growing plants in a nutrient-rich water solution without soil?",
         "correct": "Hydroponics",
-        "wrong": ["Terracing", "Silviculture", "Composting"],
+        "wrong": [
+            "Terracing",
+            "Silviculture",
+            "Composting"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1055,7 +1525,11 @@
         "difficulty": "Easy",
         "prompt": "In Scrabble, how many bonus points are awarded for playing all seven tiles in a single turn?",
         "correct": "50",
-        "wrong": ["25", "40", "100"],
+        "wrong": [
+            "25",
+            "40",
+            "100"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1064,7 +1538,11 @@
         "difficulty": "Medium",
         "prompt": "In standard Monopoly, which property is the most expensive on the board?",
         "correct": "Boardwalk",
-        "wrong": ["Park Place", "Pennsylvania Avenue", "Marvin Gardens"],
+        "wrong": [
+            "Park Place",
+            "Pennsylvania Avenue",
+            "Marvin Gardens"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1073,7 +1551,11 @@
         "difficulty": "Easy",
         "prompt": "Who was the first human to travel into outer space?",
         "correct": "Yuri Gagarin",
-        "wrong": ["Neil Armstrong", "John Glenn", "Buzz Aldrin"],
+        "wrong": [
+            "Neil Armstrong",
+            "John Glenn",
+            "Buzz Aldrin"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1082,7 +1564,11 @@
         "difficulty": "Medium",
         "prompt": "What was the name of the first artificial satellite ever launched into Earth orbit?",
         "correct": "Sputnik 1",
-        "wrong": ["Explorer 1", "Vostok 1", "Voyager 1"],
+        "wrong": [
+            "Explorer 1",
+            "Vostok 1",
+            "Voyager 1"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1091,7 +1577,11 @@
         "difficulty": "Hard",
         "prompt": "Which NASA spacecraft became the first human-made object to enter interstellar space?",
         "correct": "Voyager 1",
-        "wrong": ["Pioneer 10", "New Horizons", "Cassini"],
+        "wrong": [
+            "Pioneer 10",
+            "New Horizons",
+            "Cassini"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1100,7 +1590,11 @@
         "difficulty": "Easy",
         "prompt": "Which three basic patterns are used to classify human fingerprints?",
         "correct": "Loop, whorl, and arch",
-        "wrong": ["Spiral, curve, and dot", "Wave, ridge, and ring", "Line, fork, and circle"],
+        "wrong": [
+            "Spiral, curve, and dot",
+            "Wave, ridge, and ring",
+            "Line, fork, and circle"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1109,7 +1603,11 @@
         "difficulty": "Medium",
         "prompt": "What chemical glows blue under ultraviolet light when it reacts with iron in blood?",
         "correct": "Luminol",
-        "wrong": ["Ethanol", "Acetone", "Formaldehyde"],
+        "wrong": [
+            "Ethanol",
+            "Acetone",
+            "Formaldehyde"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1118,7 +1616,11 @@
         "difficulty": "Easy",
         "prompt": "In West African and Caribbean folklore, what kind of creature is the trickster character Anansi?",
         "correct": "Spider",
-        "wrong": ["Rabbit", "Hyena", "Crow"],
+        "wrong": [
+            "Rabbit",
+            "Hyena",
+            "Crow"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1127,7 +1629,11 @@
         "difficulty": "Medium",
         "prompt": "In Japanese folklore, what is a 'Kitsune'?",
         "correct": "Fox spirit",
-        "wrong": ["Mountain ogre", "Water imp", "Thunder bird"],
+        "wrong": [
+            "Mountain ogre",
+            "Water imp",
+            "Thunder bird"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1136,7 +1642,11 @@
         "difficulty": "Easy",
         "prompt": "What are the small decorative strokes at the ends of letters in fonts like Times New Roman called?",
         "correct": "Serifs",
-        "wrong": ["Kerns", "Glyphs", "Ligatures"],
+        "wrong": [
+            "Kerns",
+            "Glyphs",
+            "Ligatures"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1145,7 +1655,11 @@
         "difficulty": "Medium",
         "prompt": "What term refers to adjusting the horizontal spacing between two specific characters?",
         "correct": "Kerning",
-        "wrong": ["Leading", "Tracking", "Alignment"],
+        "wrong": [
+            "Leading",
+            "Tracking",
+            "Alignment"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1154,7 +1668,11 @@
         "difficulty": "Hard",
         "prompt": "What is the vertical space between lines of text called?",
         "correct": "Leading",
-        "wrong": ["Kerning", "Baseline", "X-height"],
+        "wrong": [
+            "Kerning",
+            "Baseline",
+            "X-height"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1163,7 +1681,11 @@
         "difficulty": "Easy",
         "prompt": "Which coffee drink is made by adding hot water to a shot of espresso?",
         "correct": "Americano",
-        "wrong": ["Macchiato", "Cortado", "Flat white"],
+        "wrong": [
+            "Macchiato",
+            "Cortado",
+            "Flat white"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1172,7 +1694,11 @@
         "difficulty": "Medium",
         "prompt": "Which two species account for nearly all commercially grown coffee in the world?",
         "correct": "Arabica and Robusta",
-        "wrong": ["Liberica and Excelsa", "Typica and Bourbon", "Caturra and Geisha"],
+        "wrong": [
+            "Liberica and Excelsa",
+            "Typica and Bourbon",
+            "Caturra and Geisha"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1181,7 +1707,11 @@
         "difficulty": "Hard",
         "prompt": "From which plant are true green, black, oolong, and white teas all made?",
         "correct": "Camellia sinensis",
-        "wrong": ["Aspalathus linearis", "Hibiscus sabdariffa", "Ilex paraguariensis"],
+        "wrong": [
+            "Aspalathus linearis",
+            "Hibiscus sabdariffa",
+            "Ilex paraguariensis"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1190,7 +1720,11 @@
         "difficulty": "Easy",
         "prompt": "What is a designated belt of parks or farmland kept around a city to limit urban sprawl called?",
         "correct": "Greenbelt",
-        "wrong": ["Subdivision", "Cul-de-sac", "Roundabout"],
+        "wrong": [
+            "Subdivision",
+            "Cul-de-sac",
+            "Roundabout"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1199,7 +1733,11 @@
         "difficulty": "Medium",
         "prompt": "What is the urban planning concept where daily needs are reachable by walking or biking within 15 minutes?",
         "correct": "15-minute city",
-        "wrong": ["Garden city", "Radiant city", "Linear city"],
+        "wrong": [
+            "Garden city",
+            "Radiant city",
+            "Linear city"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1208,7 +1746,11 @@
         "difficulty": "Easy",
         "prompt": "Who designed the iconic 'Little Black Dress' popularized in the 1920s?",
         "correct": "Coco Chanel",
-        "wrong": ["Christian Dior", "Yves Saint Laurent", "Elsa Schiaparelli"],
+        "wrong": [
+            "Christian Dior",
+            "Yves Saint Laurent",
+            "Elsa Schiaparelli"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1217,7 +1759,11 @@
         "difficulty": "Medium",
         "prompt": "Which French fashion house introduced the 'New Look' silhouette in 1947?",
         "correct": "Christian Dior",
-        "wrong": ["Balenciaga", "Givenchy", "Lanvin"],
+        "wrong": [
+            "Balenciaga",
+            "Givenchy",
+            "Lanvin"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1226,7 +1772,11 @@
         "difficulty": "Easy",
         "prompt": "What kingdom of living organisms do mushrooms belong to?",
         "correct": "Fungi",
-        "wrong": ["Plantae", "Animalia", "Protista"],
+        "wrong": [
+            "Plantae",
+            "Animalia",
+            "Protista"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1235,7 +1785,11 @@
         "difficulty": "Medium",
         "prompt": "What is the thread-like underground network that makes up the main body of a fungus?",
         "correct": "Mycelium",
-        "wrong": ["Rhizome", "Taproot", "Tendril"],
+        "wrong": [
+            "Rhizome",
+            "Taproot",
+            "Tendril"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1244,7 +1798,11 @@
         "difficulty": "Hard",
         "prompt": "Which fungal cell wall polysaccharide gives mushrooms structural rigidity?",
         "correct": "Chitin",
-        "wrong": ["Cellulose", "Lignin", "Peptidoglycan"],
+        "wrong": [
+            "Cellulose",
+            "Lignin",
+            "Peptidoglycan"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1253,7 +1811,11 @@
         "difficulty": "Easy",
         "prompt": "What is the traditional name for the horizontal dial and shadow-casting gnomon that tells time using the sun?",
         "correct": "Sundial",
-        "wrong": ["Astrolabe", "Hourglass", "Chronometer"],
+        "wrong": [
+            "Astrolabe",
+            "Hourglass",
+            "Chronometer"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1262,7 +1824,11 @@
         "difficulty": "Medium",
         "prompt": "What mechanical device inside a watch regulates the steady release of energy from the mainspring?",
         "correct": "Escapement",
-        "wrong": ["Bezel", "Crown", "Oscillator"],
+        "wrong": [
+            "Bezel",
+            "Crown",
+            "Oscillator"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1271,7 +1837,11 @@
         "difficulty": "Hard",
         "prompt": "Which Swiss-invented rotating cage mechanism counters the effect of gravity on a mechanical watch's accuracy?",
         "correct": "Tourbillon",
-        "wrong": ["Chronograph", "Perpetual calendar", "Repeater"],
+        "wrong": [
+            "Chronograph",
+            "Perpetual calendar",
+            "Repeater"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1280,7 +1850,11 @@
         "difficulty": "Easy",
         "prompt": "What symbol on a map shows the cardinal directions north, south, east, and west?",
         "correct": "Compass rose",
-        "wrong": ["Scale bar", "Legend", "Graticule"],
+        "wrong": [
+            "Scale bar",
+            "Legend",
+            "Graticule"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1289,7 +1863,11 @@
         "difficulty": "Medium",
         "prompt": "What are lines on a topographic map that connect points of equal elevation?",
         "correct": "Contour lines",
-        "wrong": ["Isobars", "Isotherms", "Meridians"],
+        "wrong": [
+            "Isobars",
+            "Isotherms",
+            "Meridians"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1298,7 +1876,11 @@
         "difficulty": "Hard",
         "prompt": "Which cylindrical map projection dramatically enlarges landmasses near the poles, such as Greenland?",
         "correct": "Mercator projection",
-        "wrong": ["Robinson projection", "Winkel tripel projection", "Mollweide projection"],
+        "wrong": [
+            "Robinson projection",
+            "Winkel tripel projection",
+            "Mollweide projection"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1307,7 +1889,11 @@
         "difficulty": "Easy",
         "prompt": "What is the study of flags called?",
         "correct": "Vexillology",
-        "wrong": ["Heraldry", "Numismatics", "Philately"],
+        "wrong": [
+            "Heraldry",
+            "Numismatics",
+            "Philately"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1316,7 +1902,11 @@
         "difficulty": "Medium",
         "prompt": "Which country is the only one in the world whose national flag is not a rectangle?",
         "correct": "Nepal",
-        "wrong": ["Switzerland", "Vatican City", "Bhutan"],
+        "wrong": [
+            "Switzerland",
+            "Vatican City",
+            "Bhutan"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1325,7 +1915,11 @@
         "difficulty": "Hard",
         "prompt": "What is the technical term for the upper-left corner of a flag closest to the flagpole?",
         "correct": "Canton",
-        "wrong": ["Fly", "Hoist", "Field"],
+        "wrong": [
+            "Fly",
+            "Hoist",
+            "Field"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1334,7 +1928,11 @@
         "difficulty": "Easy",
         "prompt": "What is the term for the study and collection of coins and paper currency?",
         "correct": "Numismatics",
-        "wrong": ["Philately", "Cartography", "Epigraphy"],
+        "wrong": [
+            "Philately",
+            "Cartography",
+            "Epigraphy"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1343,7 +1941,11 @@
         "difficulty": "Medium",
         "prompt": "What are the raised ridges around the edge of a coin historically meant to prevent?",
         "correct": "Coin clipping",
-        "wrong": ["Rusting", "Counterfeit ink", "Static buildup"],
+        "wrong": [
+            "Rusting",
+            "Counterfeit ink",
+            "Static buildup"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1352,7 +1954,11 @@
         "difficulty": "Hard",
         "prompt": "In coin terminology, what is the front 'heads' side of a coin officially called?",
         "correct": "Obverse",
-        "wrong": ["Reverse", "Planchet", "Relief"],
+        "wrong": [
+            "Reverse",
+            "Planchet",
+            "Relief"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1361,7 +1967,11 @@
         "difficulty": "Easy",
         "prompt": "What do philatelists collect?",
         "correct": "Postage stamps",
-        "wrong": ["Vinyl records", "Antique maps", "Fossils"],
+        "wrong": [
+            "Vinyl records",
+            "Antique maps",
+            "Fossils"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1370,7 +1980,11 @@
         "difficulty": "Medium",
         "prompt": "What was the name of the world's first adhesive postage stamp issued in 1840?",
         "correct": "Penny Black",
-        "wrong": ["Two Penny Blue", "Inverted Jenny", "Treskilling Yellow"],
+        "wrong": [
+            "Two Penny Blue",
+            "Inverted Jenny",
+            "Treskilling Yellow"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1379,7 +1993,11 @@
         "difficulty": "Hard",
         "prompt": "What famous US airmail stamp misprint features an upside-down Curtiss JN-4 biplane?",
         "correct": "Inverted Jenny",
-        "wrong": ["Blue Mauritius", "Basel Dove", "British Guiana One-Cent"],
+        "wrong": [
+            "Blue Mauritius",
+            "Basel Dove",
+            "British Guiana One-Cent"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1388,7 +2006,11 @@
         "difficulty": "Easy",
         "prompt": "What type of scientist studies fossils to understand ancient life on Earth?",
         "correct": "Paleontologist",
-        "wrong": ["Archaeologist", "Geodesist", "Ornithologist"],
+        "wrong": [
+            "Archaeologist",
+            "Geodesist",
+            "Ornithologist"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1397,7 +2019,11 @@
         "difficulty": "Medium",
         "prompt": "During which geological period did Tyrannosaurus rex live?",
         "correct": "Cretaceous",
-        "wrong": ["Jurassic", "Triassic", "Permian"],
+        "wrong": [
+            "Jurassic",
+            "Triassic",
+            "Permian"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1406,7 +2032,11 @@
         "difficulty": "Hard",
         "prompt": "What is the name of the famous transitional fossil bridging dinosaurs and modern birds?",
         "correct": "Archaeopteryx",
-        "wrong": ["Tiktaalik", "Pteranodon", "Coelacanth"],
+        "wrong": [
+            "Tiktaalik",
+            "Pteranodon",
+            "Coelacanth"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1415,7 +2045,11 @@
         "difficulty": "Easy",
         "prompt": "How many legs does an adult insect have?",
         "correct": "6",
-        "wrong": ["4", "8", "10"],
+        "wrong": [
+            "4",
+            "8",
+            "10"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1424,7 +2058,11 @@
         "difficulty": "Medium",
         "prompt": "Which order of insects includes beetles, the largest group of living organisms on Earth?",
         "correct": "Coleoptera",
-        "wrong": ["Lepidoptera", "Hymenoptera", "Diptera"],
+        "wrong": [
+            "Lepidoptera",
+            "Hymenoptera",
+            "Diptera"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1433,7 +2071,11 @@
         "difficulty": "Hard",
         "prompt": "What is the hardened protective front wing cover of a beetle called?",
         "correct": "Elytra",
-        "wrong": ["Thorax", "Spiracle", "Ovipositor"],
+        "wrong": [
+            "Thorax",
+            "Spiracle",
+            "Ovipositor"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1442,7 +2084,11 @@
         "difficulty": "Easy",
         "prompt": "Which bird is capable of flying backward?",
         "correct": "Hummingbird",
-        "wrong": ["Kingfisher", "Swift", "Albatross"],
+        "wrong": [
+            "Kingfisher",
+            "Swift",
+            "Albatross"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1451,7 +2097,11 @@
         "difficulty": "Medium",
         "prompt": "Which seabird has the longest wingspan of any living bird?",
         "correct": "Wandering albatross",
-        "wrong": ["Andean condor", "Pelican", "Frigatebird"],
+        "wrong": [
+            "Andean condor",
+            "Pelican",
+            "Frigatebird"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1460,7 +2110,11 @@
         "difficulty": "Hard",
         "prompt": "What is the specialized vocal organ in birds that allows them to sing complex notes?",
         "correct": "Syrinx",
-        "wrong": ["Larynx", "Crop", "Gizzard"],
+        "wrong": [
+            "Larynx",
+            "Crop",
+            "Gizzard"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1469,7 +2123,11 @@
         "difficulty": "Easy",
         "prompt": "What is the term for reptiles and amphibians that rely on external sources to regulate body temperature?",
         "correct": "Ectothermic",
-        "wrong": ["Endothermic", "Homeothermic", "Bioluminescent"],
+        "wrong": [
+            "Endothermic",
+            "Homeothermic",
+            "Bioluminescent"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1478,7 +2136,11 @@
         "difficulty": "Medium",
         "prompt": "What is the largest living species of lizard in the world?",
         "correct": "Komodo dragon",
-        "wrong": ["Gila monster", "Green iguana", "Nile monitor"],
+        "wrong": [
+            "Gila monster",
+            "Green iguana",
+            "Nile monitor"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1487,7 +2149,11 @@
         "difficulty": "Hard",
         "prompt": "Which sensory organ in the roof of a snake's mouth detects airborne scent particles from its tongue?",
         "correct": "Jacobson's organ",
-        "wrong": ["Lateral line", "Ampullae of Lorenzini", "Tympanum"],
+        "wrong": [
+            "Lateral line",
+            "Ampullae of Lorenzini",
+            "Tympanum"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1496,7 +2162,11 @@
         "difficulty": "Easy",
         "prompt": "What unit is commonly used to measure the intensity or loudness of sound?",
         "correct": "Decibel",
-        "wrong": ["Hertz", "Watt", "Lumen"],
+        "wrong": [
+            "Hertz",
+            "Watt",
+            "Lumen"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1505,7 +2175,11 @@
         "difficulty": "Medium",
         "prompt": "What phenomenon causes the pitch of a siren to sound higher as it approaches and lower as it moves away?",
         "correct": "Doppler effect",
-        "wrong": ["Resonance", "Refraction", "Diffraction"],
+        "wrong": [
+            "Resonance",
+            "Refraction",
+            "Diffraction"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1514,7 +2188,11 @@
         "difficulty": "Hard",
         "prompt": "What is an ultra-quiet room designed to completely absorb reflections of sound waves called?",
         "correct": "Anechoic chamber",
-        "wrong": ["Reverberation room", "Faraday cage", "Vacuum bell"],
+        "wrong": [
+            "Reverberation room",
+            "Faraday cage",
+            "Vacuum bell"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1523,7 +2201,11 @@
         "difficulty": "Easy",
         "prompt": "What optical device bends light to separate white light into a spectrum of colors?",
         "correct": "Prism",
-        "wrong": ["Polarizer", "Aperture", "Shutter"],
+        "wrong": [
+            "Polarizer",
+            "Aperture",
+            "Shutter"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1532,7 +2214,11 @@
         "difficulty": "Medium",
         "prompt": "What is the bending of a light ray as it passes from one transparent medium into another called?",
         "correct": "Refraction",
-        "wrong": ["Reflection", "Scattering", "Polarization"],
+        "wrong": [
+            "Reflection",
+            "Scattering",
+            "Polarization"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1541,7 +2227,11 @@
         "difficulty": "Hard",
         "prompt": "Which physical law relates the angles of incidence and refraction to the refractive indices of two media?",
         "correct": "Snell's law",
-        "wrong": ["Hooke's law", "Boyle's law", "Ohm's law"],
+        "wrong": [
+            "Hooke's law",
+            "Boyle's law",
+            "Ohm's law"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1550,7 +2240,11 @@
         "difficulty": "Easy",
         "prompt": "In which state of matter do particles have the highest average kinetic energy?",
         "correct": "Gas",
-        "wrong": ["Liquid", "Solid", "Ice"],
+        "wrong": [
+            "Liquid",
+            "Solid",
+            "Ice"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1559,7 +2253,11 @@
         "difficulty": "Medium",
         "prompt": "What is the theoretical lowest possible temperature where molecular motion reaches a minimum?",
         "correct": "Absolute zero",
-        "wrong": ["Triple point", "Freezing point", "Curie point"],
+        "wrong": [
+            "Triple point",
+            "Freezing point",
+            "Curie point"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1568,7 +2266,11 @@
         "difficulty": "Hard",
         "prompt": "Which thermodynamic quantity measures the degree of disorder or randomness in a system?",
         "correct": "Entropy",
-        "wrong": ["Enthalpy", "Conductivity", "Viscosity"],
+        "wrong": [
+            "Enthalpy",
+            "Conductivity",
+            "Viscosity"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1577,7 +2279,11 @@
         "difficulty": "Easy",
         "prompt": "Which alloy is primarily made by mixing copper and tin?",
         "correct": "Bronze",
-        "wrong": ["Brass", "Steel", "Pewter"],
+        "wrong": [
+            "Brass",
+            "Steel",
+            "Pewter"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1586,7 +2292,11 @@
         "difficulty": "Medium",
         "prompt": "Which element is added to iron to produce stainless steel that resists rusting?",
         "correct": "Chromium",
-        "wrong": ["Zinc", "Lead", "Magnesium"],
+        "wrong": [
+            "Zinc",
+            "Lead",
+            "Magnesium"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1595,7 +2305,11 @@
         "difficulty": "Hard",
         "prompt": "What is the heat-treatment process that slowly cools metal to soften it and relieve internal stress?",
         "correct": "Annealing",
-        "wrong": ["Quenching", "Galvanizing", "Anodizing"],
+        "wrong": [
+            "Quenching",
+            "Galvanizing",
+            "Anodizing"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1604,7 +2318,11 @@
         "difficulty": "Easy",
         "prompt": "What high-temperature oven is used to fire and harden clay pottery?",
         "correct": "Kiln",
-        "wrong": ["Foundry", "Autoclave", "Crucible"],
+        "wrong": [
+            "Foundry",
+            "Autoclave",
+            "Crucible"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1613,7 +2331,11 @@
         "difficulty": "Medium",
         "prompt": "What fine, translucent white ceramic was originally developed in China?",
         "correct": "Porcelain",
-        "wrong": ["Terracotta", "Earthenware", "Adobe"],
+        "wrong": [
+            "Terracotta",
+            "Earthenware",
+            "Adobe"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1622,7 +2344,11 @@
         "difficulty": "Hard",
         "prompt": "What is the term for the first firing of raw clay to turn it into a hardened, unglazed state?",
         "correct": "Bisque firing",
-        "wrong": ["Glaze firing", "Raku firing", "Slip casting"],
+        "wrong": [
+            "Glaze firing",
+            "Raku firing",
+            "Slip casting"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1631,7 +2357,11 @@
         "difficulty": "Easy",
         "prompt": "On a weaving loom, what are the lengthwise threads held under tension called?",
         "correct": "Warp",
-        "wrong": ["Weft", "Selvedge", "Bobbin"],
+        "wrong": [
+            "Weft",
+            "Selvedge",
+            "Bobbin"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1640,7 +2370,11 @@
         "difficulty": "Medium",
         "prompt": "Which natural plant fiber is used to make linen fabric?",
         "correct": "Flax",
-        "wrong": ["Jute", "Cotton", "Bamboo"],
+        "wrong": [
+            "Jute",
+            "Cotton",
+            "Bamboo"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1649,7 +2383,11 @@
         "difficulty": "Hard",
         "prompt": "What traditional Indonesian wax-resist dyeing technique creates intricate patterns on cloth?",
         "correct": "Batik",
-        "wrong": ["Ikat", "Shibori", "Damask"],
+        "wrong": [
+            "Ikat",
+            "Shibori",
+            "Damask"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1658,7 +2396,11 @@
         "difficulty": "Easy",
         "prompt": "What is the pointed metal or reed tip of a fountain or dip pen called?",
         "correct": "Nib",
-        "wrong": ["Ferrule", "Shaft", "Barrel"],
+        "wrong": [
+            "Ferrule",
+            "Shaft",
+            "Barrel"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1667,7 +2409,11 @@
         "difficulty": "Medium",
         "prompt": "What is the Japanese art of brush-and-ink calligraphy called?",
         "correct": "Shodo",
-        "wrong": ["Kendo", "Sado", "Budo"],
+        "wrong": [
+            "Kendo",
+            "Sado",
+            "Budo"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1676,7 +2422,11 @@
         "difficulty": "Hard",
         "prompt": "Which medieval western European calligraphy style was characterized by dense, angular, dark letterforms?",
         "correct": "Blackletter",
-        "wrong": ["Copperplate", "Spencerian", "Uncial"],
+        "wrong": [
+            "Copperplate",
+            "Spencerian",
+            "Uncial"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1685,7 +2435,11 @@
         "difficulty": "Easy",
         "prompt": "Which microorganism makes bread dough rise by producing carbon dioxide gas?",
         "correct": "Yeast",
-        "wrong": ["Lactobacillus", "Penicillium", "Algae"],
+        "wrong": [
+            "Lactobacillus",
+            "Penicillium",
+            "Algae"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1694,7 +2448,11 @@
         "difficulty": "Medium",
         "prompt": "What elastic protein network forms when wheat flour is mixed with water and kneaded?",
         "correct": "Gluten",
-        "wrong": ["Casein", "Gelatin", "Albumin"],
+        "wrong": [
+            "Casein",
+            "Gelatin",
+            "Albumin"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1703,7 +2461,11 @@
         "difficulty": "Hard",
         "prompt": "What chemical browning reaction occurs between amino acids and reducing sugars when crusts bake?",
         "correct": "Maillard reaction",
-        "wrong": ["Caramelization", "Saponification", "Emulsification"],
+        "wrong": [
+            "Caramelization",
+            "Saponification",
+            "Emulsification"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1712,7 +2474,11 @@
         "difficulty": "Easy",
         "prompt": "What fermented cabbage dish is a staple side in Korean cuisine?",
         "correct": "Kimchi",
-        "wrong": ["Sauerkraut", "Miso", "Tempeh"],
+        "wrong": [
+            "Sauerkraut",
+            "Miso",
+            "Tempeh"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1721,7 +2487,11 @@
         "difficulty": "Medium",
         "prompt": "What symbiotic culture of bacteria and yeast is used to brew kombucha?",
         "correct": "SCOBY",
-        "wrong": ["Koji", "Starter levain", "Roux"],
+        "wrong": [
+            "Koji",
+            "Starter levain",
+            "Roux"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1730,7 +2500,11 @@
         "difficulty": "Hard",
         "prompt": "Which mold fungus is used in Japan to ferment soybeans into miso and soy sauce?",
         "correct": "Aspergillus oryzae",
-        "wrong": ["Saccharomyces cerevisiae", "Acetobacter aceti", "Rhizopus oligosporus"],
+        "wrong": [
+            "Saccharomyces cerevisiae",
+            "Acetobacter aceti",
+            "Rhizopus oligosporus"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1739,7 +2513,11 @@
         "difficulty": "Easy",
         "prompt": "On a ship, what is the left side called when facing forward toward the bow?",
         "correct": "Port",
-        "wrong": ["Starboard", "Stern", "Aft"],
+        "wrong": [
+            "Starboard",
+            "Stern",
+            "Aft"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1748,7 +2526,11 @@
         "difficulty": "Medium",
         "prompt": "One knot of ship speed equals one of which distance unit per hour?",
         "correct": "Nautical mile",
-        "wrong": ["Statute mile", "Kilometer", "Fathom"],
+        "wrong": [
+            "Statute mile",
+            "Kilometer",
+            "Fathom"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1757,7 +2539,11 @@
         "difficulty": "Hard",
         "prompt": "What traditional navigation instrument measures the angle between a celestial body and the horizon?",
         "correct": "Sextant",
-        "wrong": ["Compass", "Binnacle", "Windlass"],
+        "wrong": [
+            "Compass",
+            "Binnacle",
+            "Windlass"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1766,7 +2552,11 @@
         "difficulty": "Easy",
         "prompt": "What is the standard distance between the inner faces of the two rails on most railways worldwide?",
         "correct": "1,435 mm (4 ft 8.5 in)",
-        "wrong": ["1,000 mm", "1,676 mm", "1,200 mm"],
+        "wrong": [
+            "1,000 mm",
+            "1,676 mm",
+            "1,200 mm"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1775,7 +2565,11 @@
         "difficulty": "Medium",
         "prompt": "What is the name of the railway system that uses magnetic levitation to propel trains without touching the track?",
         "correct": "Maglev",
-        "wrong": ["Monorail", "Funicular", "Rack railway"],
+        "wrong": [
+            "Monorail",
+            "Funicular",
+            "Rack railway"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1784,7 +2578,11 @@
         "difficulty": "Hard",
         "prompt": "What overhead wire arm on an electric train collects power from the catenary cable?",
         "correct": "Pantograph",
-        "wrong": ["Bogie", "Coupler", "Buffer"],
+        "wrong": [
+            "Bogie",
+            "Coupler",
+            "Buffer"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1793,7 +2591,11 @@
         "difficulty": "Easy",
         "prompt": "What does the standard shipping abbreviation 'SKU' stand for?",
         "correct": "Stock Keeping Unit",
-        "wrong": ["Shipping Key Utility", "Standard Cargo Unit", "Storage Kit Unit"],
+        "wrong": [
+            "Shipping Key Utility",
+            "Standard Cargo Unit",
+            "Storage Kit Unit"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1802,7 +2604,11 @@
         "difficulty": "Medium",
         "prompt": "What inventory management method ensures the oldest stock is sold or used first?",
         "correct": "FIFO (First In, First Out)",
-        "wrong": ["LIFO (Last In, First Out)", "JIT (Just In Time)", "EOQ (Economic Order Quantity)"],
+        "wrong": [
+            "LIFO (Last In, First Out)",
+            "JIT (Just In Time)",
+            "EOQ (Economic Order Quantity)"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1811,7 +2617,11 @@
         "difficulty": "Hard",
         "prompt": "What standardized twenty-foot cargo container unit is used to measure ship capacity worldwide?",
         "correct": "TEU",
-        "wrong": ["FOB", "CIF", "LCL"],
+        "wrong": [
+            "FOB",
+            "CIF",
+            "LCL"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1820,7 +2630,11 @@
         "difficulty": "Easy",
         "prompt": "What is the regular payment made by a policyholder to keep an insurance policy active?",
         "correct": "Premium",
-        "wrong": ["Deductible", "Dividend", "Principal"],
+        "wrong": [
+            "Deductible",
+            "Dividend",
+            "Principal"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1829,7 +2643,11 @@
         "difficulty": "Medium",
         "prompt": "What is the out-of-pocket amount a policyholder pays before insurance coverage kicks in?",
         "correct": "Deductible",
-        "wrong": ["Surcharge", "Annuity", "Liability"],
+        "wrong": [
+            "Surcharge",
+            "Annuity",
+            "Liability"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1838,7 +2656,11 @@
         "difficulty": "Hard",
         "prompt": "What statistical table shows the probability that a person of a given age will die before their next birthday?",
         "correct": "Mortality table",
-        "wrong": ["Amortization schedule", "Payoff matrix", "Yield curve"],
+        "wrong": [
+            "Amortization schedule",
+            "Payoff matrix",
+            "Yield curve"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1847,7 +2669,11 @@
         "difficulty": "Easy",
         "prompt": "What type of attack tricks users into revealing passwords by impersonating a trustworthy website or email?",
         "correct": "Phishing",
-        "wrong": ["DDoS", "Brute force", "Defragmentation"],
+        "wrong": [
+            "DDoS",
+            "Brute force",
+            "Defragmentation"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1856,7 +2682,11 @@
         "difficulty": "Medium",
         "prompt": "What is a security model that assumes no user or device should be trusted automatically inside or outside a network?",
         "correct": "Zero trust",
-        "wrong": ["Air gap", "Defense in depth", "DMZ"],
+        "wrong": [
+            "Air gap",
+            "Defense in depth",
+            "DMZ"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1865,7 +2695,11 @@
         "difficulty": "Hard",
         "prompt": "What is a software vulnerability that is exploited before the vendor knows about it or releases a patch?",
         "correct": "Zero-day vulnerability",
-        "wrong": ["SQL injection", "Buffer overflow", "Man-in-the-middle"],
+        "wrong": [
+            "SQL injection",
+            "Buffer overflow",
+            "Man-in-the-middle"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1874,7 +2708,11 @@
         "difficulty": "Easy",
         "prompt": "What is a situation where one player's gain exactly equals another player's loss?",
         "correct": "Zero-sum game",
-        "wrong": ["Cooperative game", "Repeated game", "Auction game"],
+        "wrong": [
+            "Cooperative game",
+            "Repeated game",
+            "Auction game"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1883,7 +2721,11 @@
         "difficulty": "Medium",
         "prompt": "Which famous scenario shows two suspects who might both betray each other even though cooperating would yield a better mutual outcome?",
         "correct": "Prisoner's dilemma",
-        "wrong": ["Trolley problem", "Monty Hall problem", "Ship of Theseus"],
+        "wrong": [
+            "Trolley problem",
+            "Monty Hall problem",
+            "Ship of Theseus"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1892,7 +2734,11 @@
         "difficulty": "Hard",
         "prompt": "What state occurs when no player can improve their outcome by unilaterally changing their own strategy?",
         "correct": "Nash equilibrium",
-        "wrong": ["Pareto frontier", "Minimax theorem", "Saddle point"],
+        "wrong": [
+            "Pareto frontier",
+            "Minimax theorem",
+            "Saddle point"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1901,7 +2747,11 @@
         "difficulty": "Easy",
         "prompt": "What logical fallacy attacks the person making an argument instead of the argument itself?",
         "correct": "Ad hominem",
-        "wrong": ["Straw man", "Red herring", "False dilemma"],
+        "wrong": [
+            "Straw man",
+            "Red herring",
+            "False dilemma"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1910,7 +2760,11 @@
         "difficulty": "Medium",
         "prompt": "What is a deductive argument consisting of two premises and a conclusion, such as 'All men are mortal; Socrates is a man; therefore Socrates is mortal'?",
         "correct": "Syllogism",
-        "wrong": ["Paradox", "Tautology", "Analogy"],
+        "wrong": [
+            "Paradox",
+            "Tautology",
+            "Analogy"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1919,7 +2773,11 @@
         "difficulty": "Hard",
         "prompt": "What valid rule of inference has the form: if P implies Q, and Q is false, then P is false?",
         "correct": "Modus tollens",
-        "wrong": ["Modus ponens", "Affirming the consequent", "Circular reasoning"],
+        "wrong": [
+            "Modus ponens",
+            "Affirming the consequent",
+            "Circular reasoning"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1928,7 +2786,11 @@
         "difficulty": "Easy",
         "prompt": "In Aristotle's rhetoric, which appeal relies on emotion?",
         "correct": "Pathos",
-        "wrong": ["Ethos", "Logos", "Kairos"],
+        "wrong": [
+            "Ethos",
+            "Logos",
+            "Kairos"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1937,7 +2799,11 @@
         "difficulty": "Medium",
         "prompt": "What figure of speech deliberately exaggerates for emphasis, such as 'I told you a million times'?",
         "correct": "Hyperbole",
-        "wrong": ["Litotes", "Metonymy", "Alliteration"],
+        "wrong": [
+            "Litotes",
+            "Metonymy",
+            "Alliteration"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1946,7 +2812,11 @@
         "difficulty": "Hard",
         "prompt": "What rhetorical device repeats a word or phrase at the beginning of successive clauses?",
         "correct": "Anaphora",
-        "wrong": ["Chiasmus", "Epistrophe", "Asyndeton"],
+        "wrong": [
+            "Chiasmus",
+            "Epistrophe",
+            "Asyndeton"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1955,7 +2825,11 @@
         "difficulty": "Easy",
         "prompt": "At what approximate angle should your elbows ideally be bent when typing at a desk?",
         "correct": "90 degrees",
-        "wrong": ["45 degrees", "135 degrees", "180 degrees"],
+        "wrong": [
+            "45 degrees",
+            "135 degrees",
+            "180 degrees"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1964,7 +2838,11 @@
         "difficulty": "Medium",
         "prompt": "What guideline recommends looking at an object 20 feet away for 20 seconds every 20 minutes of screen work?",
         "correct": "20-20-20 rule",
-        "wrong": ["80-20 rule", "50-30-20 rule", "10-10-10 rule"],
+        "wrong": [
+            "80-20 rule",
+            "50-30-20 rule",
+            "10-10-10 rule"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1973,7 +2851,11 @@
         "difficulty": "Hard",
         "prompt": "What nerve is compressed at the wrist in carpal tunnel syndrome?",
         "correct": "Median nerve",
-        "wrong": ["Ulnar nerve", "Radial nerve", "Sciatic nerve"],
+        "wrong": [
+            "Ulnar nerve",
+            "Radial nerve",
+            "Sciatic nerve"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1982,7 +2864,11 @@
         "difficulty": "Easy",
         "prompt": "What apparatus in circus arts consists of a short horizontal bar suspended by two ropes or cables?",
         "correct": "Trapeze",
-        "wrong": ["Pommel horse", "Tightrope", "Trampoline"],
+        "wrong": [
+            "Pommel horse",
+            "Tightrope",
+            "Trampoline"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -1991,7 +2877,11 @@
         "difficulty": "Medium",
         "prompt": "In gymnastics, what is a 360-degree backward flip executed in midair called?",
         "correct": "Back tuck (or backflip)",
-        "wrong": ["Cartwheel", "Round-off", "Handspring"],
+        "wrong": [
+            "Cartwheel",
+            "Round-off",
+            "Handspring"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -2000,7 +2890,11 @@
         "difficulty": "Hard",
         "prompt": "What is the tightrope walking pole primarily used to increase?",
         "correct": "Moment of inertia",
-        "wrong": ["Forward velocity", "Friction on the wire", "Air resistance"],
+        "wrong": [
+            "Forward velocity",
+            "Friction on the wire",
+            "Air resistance"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -2009,7 +2903,11 @@
         "difficulty": "Easy",
         "prompt": "Which traditional origami figure is commonly folded as a symbol of peace and hope?",
         "correct": "Paper crane",
-        "wrong": ["Paper dragon", "Paper lotus", "Paper frog"],
+        "wrong": [
+            "Paper dragon",
+            "Paper lotus",
+            "Paper frog"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -2018,7 +2916,11 @@
         "difficulty": "Medium",
         "prompt": "What is the Japanese term for the art of paper cutting, as opposed to paper folding?",
         "correct": "Kirigami",
-        "wrong": ["Ikebana", "Kintsugi", "Washi"],
+        "wrong": [
+            "Ikebana",
+            "Kintsugi",
+            "Washi"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -2027,7 +2929,11 @@
         "difficulty": "Hard",
         "prompt": "Which type of fold reverses a crease into a peak pointing toward the folder?",
         "correct": "Mountain fold",
-        "wrong": ["Valley fold", "Pleat fold", "Squash fold"],
+        "wrong": [
+            "Valley fold",
+            "Pleat fold",
+            "Squash fold"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -2036,7 +2942,11 @@
         "difficulty": "Easy",
         "prompt": "What does 'FM' stand for in radio broadcasting?",
         "correct": "Frequency Modulation",
-        "wrong": ["Field Magnetism", "Fast Messaging", "Frequency Meter"],
+        "wrong": [
+            "Field Magnetism",
+            "Fast Messaging",
+            "Frequency Meter"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -2045,7 +2955,11 @@
         "difficulty": "Medium",
         "prompt": "In the NATO phonetic alphabet, what word represents the letter 'K'?",
         "correct": "Kilo",
-        "wrong": ["King", "Kappa", "Kestrel"],
+        "wrong": [
+            "King",
+            "Kappa",
+            "Kestrel"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -2054,7 +2968,11 @@
         "difficulty": "Hard",
         "prompt": "Which layer of Earth's upper atmosphere reflects shortwave radio signals over long distances?",
         "correct": "Ionosphere",
-        "wrong": ["Troposphere", "Stratosphere", "Ozone layer"],
+        "wrong": [
+            "Troposphere",
+            "Stratosphere",
+            "Ozone layer"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -2063,7 +2981,11 @@
         "difficulty": "Easy",
         "prompt": "What is the container used by an archer to hold arrows called?",
         "correct": "Quiver",
-        "wrong": ["Sheath", "Holster", "Scabbard"],
+        "wrong": [
+            "Sheath",
+            "Holster",
+            "Scabbard"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -2072,7 +2994,11 @@
         "difficulty": "Medium",
         "prompt": "What are the feathers or plastic vanes at the back of an arrow called?",
         "correct": "Fletching",
-        "wrong": ["Nock", "Crest", "Broadhead"],
+        "wrong": [
+            "Nock",
+            "Crest",
+            "Broadhead"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -2081,7 +3007,11 @@
         "difficulty": "Hard",
         "prompt": "What is the phenomenon where an arrow bends slightly around the bow handle upon release?",
         "correct": "Archer's paradox",
-        "wrong": ["Magnus effect", "Gyroscopic precession", "Torque drift"],
+        "wrong": [
+            "Magnus effect",
+            "Gyroscopic precession",
+            "Torque drift"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -2090,7 +3020,11 @@
         "difficulty": "Easy",
         "prompt": "Which Japanese martial art translates to 'empty hand'?",
         "correct": "Karate",
-        "wrong": ["Judo", "Aikido", "Kendo"],
+        "wrong": [
+            "Judo",
+            "Aikido",
+            "Kendo"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -2099,7 +3033,11 @@
         "difficulty": "Medium",
         "prompt": "Which Korean martial art is famous for its high, spinning kicks and is an Olympic sport?",
         "correct": "Taekwondo",
-        "wrong": ["Hapkido", "Muay Thai", "Capoeira"],
+        "wrong": [
+            "Hapkido",
+            "Muay Thai",
+            "Capoeira"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -2108,7 +3046,11 @@
         "difficulty": "Hard",
         "prompt": "Which Brazilian martial art blends acrobatics, music, and dance-like fighting movements?",
         "correct": "Capoeira",
-        "wrong": ["Savate", "Krav Maga", "Sambo"],
+        "wrong": [
+            "Savate",
+            "Krav Maga",
+            "Sambo"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -2117,7 +3059,11 @@
         "difficulty": "Easy",
         "prompt": "What are the light scents you smell first immediately after spraying a perfume called?",
         "correct": "Top notes",
-        "wrong": ["Base notes", "Heart notes", "Dry down"],
+        "wrong": [
+            "Base notes",
+            "Heart notes",
+            "Dry down"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -2126,7 +3072,11 @@
         "difficulty": "Medium",
         "prompt": "Which rare aromatic substance produced in the digestive system of sperm whales was historically prized in luxury perfumes?",
         "correct": "Ambergris",
-        "wrong": ["Myrrh", "Frankincense", "Bergamot"],
+        "wrong": [
+            "Myrrh",
+            "Frankincense",
+            "Bergamot"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -2135,7 +3085,11 @@
         "difficulty": "Hard",
         "prompt": "Which perfume concentration typically contains the highest percentage of aromatic oils?",
         "correct": "Extrait de parfum",
-        "wrong": ["Eau de parfum", "Eau de toilette", "Eau de cologne"],
+        "wrong": [
+            "Eau de parfum",
+            "Eau de toilette",
+            "Eau de cologne"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -2144,7 +3098,11 @@
         "difficulty": "Easy",
         "prompt": "What geometric shape do honeybees use for the cells of their honeycomb?",
         "correct": "Hexagon",
-        "wrong": ["Octagon", "Pentagon", "Square"],
+        "wrong": [
+            "Octagon",
+            "Pentagon",
+            "Square"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -2153,7 +3111,11 @@
         "difficulty": "Medium",
         "prompt": "What is the figure-eight movement honeybees perform to tell hive mates the direction and distance to flowers?",
         "correct": "Waggle dance",
-        "wrong": ["Swarm loop", "Drone march", "Forage trail"],
+        "wrong": [
+            "Swarm loop",
+            "Drone march",
+            "Forage trail"
+        ],
         "source_url": null,
         "source_license": "original"
     },
@@ -2162,7 +3124,778 @@
         "difficulty": "Hard",
         "prompt": "What nutrient-rich secretion is fed exclusively to larvae destined to become queen bees?",
         "correct": "Royal jelly",
-        "wrong": ["Propolis", "Bee bread", "Comb wax"],
+        "wrong": [
+            "Propolis",
+            "Bee bread",
+            "Comb wax"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "World Cultures",
+        "difficulty": "Easy",
+        "prompt": "Which ancient Hindu spring festival is famously celebrated by throwing colored powders and water?",
+        "correct": "Holi",
+        "wrong": [
+            "Diwali",
+            "Navratri",
+            "Pongal"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "World Cultures",
+        "difficulty": "Easy",
+        "prompt": "In Spain, how many grapes are traditionally eaten at midnight on New Year's Eve for good luck?",
+        "correct": "12",
+        "wrong": [
+            "7",
+            "10",
+            "24"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Geography",
+        "difficulty": "Easy",
+        "prompt": "Which waterfall in Venezuela is the world's tallest uninterrupted waterfall at 979 meters?",
+        "correct": "Angel Falls",
+        "wrong": [
+            "Victoria Falls",
+            "Iguazu Falls",
+            "Niagara Falls"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Geography",
+        "difficulty": "Easy",
+        "prompt": "Which desert is scientifically classified as the largest desert on Earth by low annual precipitation?",
+        "correct": "Antarctic Desert",
+        "wrong": [
+            "Sahara Desert",
+            "Gobi Desert",
+            "Arabian Desert"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Geography",
+        "difficulty": "Easy",
+        "prompt": "Which landmass is recognized as the world's largest non-continental island?",
+        "correct": "Greenland",
+        "wrong": [
+            "Madagascar",
+            "Borneo",
+            "New Guinea"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Geography",
+        "difficulty": "Easy",
+        "prompt": "Which non-polar desert along the coast of Chile is widely considered the driest on Earth?",
+        "correct": "Atacama Desert",
+        "wrong": [
+            "Namib Desert",
+            "Mojave Desert",
+            "Sonoran Desert"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Engineering",
+        "difficulty": "Easy",
+        "prompt": "What iconic 'International Orange' suspension bridge spans the strait at the entrance to San Francisco Bay?",
+        "correct": "Golden Gate Bridge",
+        "wrong": [
+            "Brooklyn Bridge",
+            "Bay Bridge",
+            "Tower Bridge"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Scuba Diving",
+        "difficulty": "Easy",
+        "prompt": "What does the acronym 'SCUBA' stand for?",
+        "correct": "Self-Contained Underwater Breathing Apparatus",
+        "wrong": [
+            "Surface-Controlled Underwater Buoyancy Aid",
+            "Standard Compressed Underwater Breathing Air",
+            "Submerged Capsule Utility Breathing Apparatus"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Speleology",
+        "difficulty": "Easy",
+        "prompt": "What are the icicle-shaped mineral formations that hang down from the ceiling of a cave called?",
+        "correct": "Stalactites",
+        "wrong": [
+            "Stalagmites",
+            "Columns",
+            "Draperies"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Botany",
+        "difficulty": "Easy",
+        "prompt": "Which famous carnivorous plant can snap its hinged leaves shut in roughly 0.1 seconds to trap insects?",
+        "correct": "Venus flytrap",
+        "wrong": [
+            "Sundew",
+            "Butterwort",
+            "Bladderwort"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Semiconductors",
+        "difficulty": "Easy",
+        "prompt": "Which chemical element is the most commonly used semiconductor material in modern computer chips?",
+        "correct": "Silicon",
+        "wrong": [
+            "Copper",
+            "Aluminum",
+            "Carbon"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Festivals",
+        "difficulty": "Easy",
+        "prompt": "During Lunar New Year, which color is traditionally displayed everywhere to symbolize good fortune and ward off evil spirits?",
+        "correct": "Red",
+        "wrong": [
+            "Blue",
+            "Purple",
+            "White"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Volcanology",
+        "difficulty": "Easy",
+        "prompt": "Which ancient Roman god of fire and metalworking gave volcanology its name?",
+        "correct": "Vulcan",
+        "wrong": [
+            "Mars",
+            "Neptune",
+            "Apollo"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Olympics",
+        "difficulty": "Easy",
+        "prompt": "Which Greek god were the ancient Olympic Games held to honor starting in 776 BCE?",
+        "correct": "Zeus",
+        "wrong": [
+            "Apollo",
+            "Poseidon",
+            "Ares"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Festivals",
+        "difficulty": "Medium",
+        "prompt": "Which annual Spanish festival in the town of Buñol involves throwing over 100 metric tons of overripe tomatoes?",
+        "correct": "La Tomatina",
+        "wrong": [
+            "San Fermín",
+            "Las Fallas",
+            "La Mercè"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "World Cultures",
+        "difficulty": "Medium",
+        "prompt": "In which European country is smashing old plates on friends' doorsteps on New Year's Eve considered a sign of affection and good luck?",
+        "correct": "Denmark",
+        "wrong": [
+            "Portugal",
+            "Poland",
+            "Austria"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Ballet",
+        "difficulty": "Medium",
+        "prompt": "Which French king founded the Académie Royale de Danse in 1661 and helped codify classical ballet's five foot positions?",
+        "correct": "Louis XIV",
+        "wrong": [
+            "Louis XVI",
+            "Henry IV",
+            "Francis I"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Ballet",
+        "difficulty": "Medium",
+        "prompt": "Which company is recognized as the oldest national ballet company in the world?",
+        "correct": "Paris Opera Ballet",
+        "wrong": [
+            "Bolshoi Ballet",
+            "Royal Ballet",
+            "New York City Ballet"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Opera",
+        "difficulty": "Medium",
+        "prompt": "Which Paris opera house features a subterranean water reservoir that inspired Gaston Leroux's 'The Phantom of the Opera'?",
+        "correct": "Palais Garnier",
+        "wrong": [
+            "Opéra Bastille",
+            "Théâtre des Champs-Élysées",
+            "La Scala"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Speleology",
+        "difficulty": "Medium",
+        "prompt": "Which cave system in Kentucky, USA, is the longest known cave system in the world?",
+        "correct": "Mammoth Cave",
+        "wrong": [
+            "Carlsbad Caverns",
+            "Son Doong Cave",
+            "Veryovkina Cave"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Volcanology",
+        "difficulty": "Medium",
+        "prompt": "Which moon of Jupiter is the most volcanically active body in the solar system?",
+        "correct": "Io",
+        "wrong": [
+            "Europa",
+            "Ganymede",
+            "Callisto"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Glaciology",
+        "difficulty": "Medium",
+        "prompt": "In formal glaciology, glacial ice is technically classified as which broad type of rock?",
+        "correct": "Metamorphic rock",
+        "wrong": [
+            "Igneous rock",
+            "Sedimentary rock",
+            "Volcanic glass"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Fencing",
+        "difficulty": "Medium",
+        "prompt": "In modern competitive fencing, which weapon limits valid target areas strictly to the torso?",
+        "correct": "Foil",
+        "wrong": [
+            "Épée",
+            "Sabre",
+            "Rapier"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Curling",
+        "difficulty": "Medium",
+        "prompt": "What are the tiny frozen water droplets sprayed onto curling ice so stones glide with reduced friction called?",
+        "correct": "The pebble",
+        "wrong": [
+            "The frost",
+            "The dimple",
+            "The grain"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Semiconductors",
+        "difficulty": "Medium",
+        "prompt": "What is the process of adding tiny amounts of impurities like boron or phosphorus to pure silicon to alter its conductivity?",
+        "correct": "Doping",
+        "wrong": [
+            "Annealing",
+            "Etching",
+            "Soldering"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Semiconductors",
+        "difficulty": "Medium",
+        "prompt": "Which research laboratory demonstrated the first working point-contact transistor in December 1947?",
+        "correct": "Bell Laboratories",
+        "wrong": [
+            "IBM Research",
+            "Xerox PARC",
+            "MIT Lincoln Laboratory"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Law",
+        "difficulty": "Medium",
+        "prompt": "What does the Latin legal phrase 'habeas corpus' literally translate to?",
+        "correct": "That you have the body",
+        "wrong": [
+            "Let the buyer beware",
+            "Beyond a reasonable doubt",
+            "By the law of the land"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Forensics",
+        "difficulty": "Medium",
+        "prompt": "What term describes jurors expecting instant, definitive lab evidence because of television crime dramas?",
+        "correct": "CSI Effect",
+        "wrong": [
+            "Halo Effect",
+            "Sherlock Bias",
+            "Trial Framing"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Volcanology",
+        "difficulty": "Medium",
+        "prompt": "What hollow subterranean tunnels form when the outer crust of a basaltic lava flow hardens and the molten core drains out?",
+        "correct": "Lava tubes",
+        "wrong": [
+            "Fumaroles",
+            "Calderas",
+            "Solfataras"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Speleology",
+        "difficulty": "Hard",
+        "prompt": "Which cave in Abkhazia, Georgia, is recognized as the deepest known cave on Earth at over 2,200 meters deep?",
+        "correct": "Veryovkina Cave",
+        "wrong": [
+            "Krubera Cave",
+            "Sarma Cave",
+            "Lamprechtsofen"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Speleology",
+        "difficulty": "Hard",
+        "prompt": "Which French explorer is widely recognized as the father of modern speleology?",
+        "correct": "Édouard-Alfred Martel",
+        "wrong": [
+            "Jacques Cousteau",
+            "Jean-Baptiste Lamarck",
+            "Louis Agassiz"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Glaciology",
+        "difficulty": "Hard",
+        "prompt": "What is the scientific term for hollow cave systems carved inside glaciers by volcanic steam or geothermal heat?",
+        "correct": "Glaciovolcanic caves",
+        "wrong": [
+            "Cryokarst tubes",
+            "Thermokarst shafts",
+            "Subglacial basins"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Glaciology",
+        "difficulty": "Hard",
+        "prompt": "Which interdisciplinary subfield of glaciology studies water ice and ice-driven landforms on moons and other planets?",
+        "correct": "Astroglaciology",
+        "wrong": [
+            "Cryogeology",
+            "Exohydrology",
+            "Planetology"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Curling",
+        "difficulty": "Hard",
+        "prompt": "From which uninhabited volcanic island off the coast of Scotland is nearly all official curling stone granite quarried?",
+        "correct": "Ailsa Craig",
+        "wrong": [
+            "Isle of Skye",
+            "St Kilda",
+            "Bass Rock"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Glassblowing",
+        "difficulty": "Hard",
+        "prompt": "In a traditional glassblowing workshop, what title is given to the lead artisan in charge of the team?",
+        "correct": "Gaffer",
+        "wrong": [
+            "Stoker",
+            "Annealer",
+            "Glazier"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Glassblowing",
+        "difficulty": "Hard",
+        "prompt": "In what year did the Republic of Venice order all glassmakers to relocate their furnaces to the island of Murano?",
+        "correct": "1291",
+        "wrong": [
+            "1348",
+            "1185",
+            "1453"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Bookbinding",
+        "difficulty": "Hard",
+        "prompt": "In traditional bookbinding, what are the folded groups of pages sewn together along the spine called?",
+        "correct": "Signatures",
+        "wrong": [
+            "Folios",
+            "Endpapers",
+            "Headbands"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Bookbinding",
+        "difficulty": "Hard",
+        "prompt": "What bookbinding art places an illustration on the edges of pages so it appears only when the pages are fanned out?",
+        "correct": "Fore-edge painting",
+        "wrong": [
+            "Marbling",
+            "Gilding",
+            "Illuminated edging"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Bookbinding",
+        "difficulty": "Hard",
+        "prompt": "What is the historic term for the rare practice of binding books in human skin?",
+        "correct": "Anthropodermic binding",
+        "wrong": [
+            "Osteographic binding",
+            "Sarcophagic binding",
+            "Dermatoglyphic binding"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Fencing",
+        "difficulty": "Hard",
+        "prompt": "Which fencing weapon was the first to introduce electronic scoring at the 1936 Berlin Olympics?",
+        "correct": "Épée",
+        "wrong": [
+            "Foil",
+            "Sabre",
+            "Broadsword"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Opera",
+        "difficulty": "Hard",
+        "prompt": "Who composed 'Dafne', widely cited as the earliest known opera (circa 1597)?",
+        "correct": "Jacopo Peri",
+        "wrong": [
+            "Claudio Monteverdi",
+            "Antonio Vivaldi",
+            "Alessandro Scarlatti"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Opera",
+        "difficulty": "Hard",
+        "prompt": "Opened in 1737 in Naples, Italy, which theater is the oldest continuously operating public opera house in the world?",
+        "correct": "Teatro di San Carlo",
+        "wrong": [
+            "La Scala",
+            "La Fenice",
+            "Teatro Colón"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Opera",
+        "difficulty": "Hard",
+        "prompt": "What late 16th-century group of Florentine intellectuals helped invent opera while trying to revive ancient Greek drama?",
+        "correct": "Florentine Camerata",
+        "wrong": [
+            "Medici Academy",
+            "Accademia della Crusca",
+            "Venetian Consort"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Archaeology",
+        "difficulty": "Hard",
+        "prompt": "Which rock type is the Rosetta Stone actually carved from, despite frequently being misidentified as black basalt?",
+        "correct": "Granodiorite",
+        "wrong": [
+            "Obsidian",
+            "Schist",
+            "Porphyry"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Archaeology",
+        "difficulty": "Hard",
+        "prompt": "Which French scholar made the definitive 1822 breakthrough deciphering Egyptian hieroglyphs via the Rosetta Stone?",
+        "correct": "Jean-François Champollion",
+        "wrong": [
+            "Heinrich Schliemann",
+            "Howard Carter",
+            "Flinders Petrie"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Archaeology",
+        "difficulty": "Hard",
+        "prompt": "Who deciphered the Mycenaean Greek script known as Linear B in 1952?",
+        "correct": "Michael Ventris",
+        "wrong": [
+            "Arthur Evans",
+            "Henry Rawlinson",
+            "Georg Grotefend"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Archaeology",
+        "difficulty": "Hard",
+        "prompt": "Which royal library in ancient Nineveh preserved over 30,000 cuneiform clay tablets, including the Epic of Gilgamesh?",
+        "correct": "Royal Library of Ashurbanipal",
+        "wrong": [
+            "Library of Pergamum",
+            "Library of Celsus",
+            "Library of Ebla"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Archaeology",
+        "difficulty": "Hard",
+        "prompt": "Which trilingual ancient inscription in modern-day Iran served as the key to deciphering Mesopotamian cuneiform?",
+        "correct": "Behistun Inscription",
+        "wrong": [
+            "Palermo Stone",
+            "Stele of Hammurabi",
+            "Cyrus Cylinder"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Semiconductors",
+        "difficulty": "Hard",
+        "prompt": "Which semiconductor material did Jack Kilby use for the first working hybrid integrated circuit prototype in 1958?",
+        "correct": "Germanium",
+        "wrong": [
+            "Silicon",
+            "Gallium arsenide",
+            "Selenium"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Semiconductors",
+        "difficulty": "Hard",
+        "prompt": "Who coined the term 'transistor' as a blend of 'transfer' and 'resistor'?",
+        "correct": "John Pierce",
+        "wrong": [
+            "William Shockley",
+            "Gordon Moore",
+            "Claude Shannon"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Semiconductors",
+        "difficulty": "Hard",
+        "prompt": "What was the name of the first commercial pocket-sized transistor radio, released in late 1954?",
+        "correct": "Regency TR-1",
+        "wrong": [
+            "Sony TR-55",
+            "Zenith Royal 500",
+            "Philco T-7"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Scuba Diving",
+        "difficulty": "Hard",
+        "prompt": "Which diver set the deepest scuba dive record at 332.35 meters in the Red Sea in 2014?",
+        "correct": "Ahmed Gabr",
+        "wrong": [
+            "Nuno Gomes",
+            "Pascal Bernabé",
+            "Herbert Nitsch"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Scuba Diving",
+        "difficulty": "Hard",
+        "prompt": "On which active Andean volcano did Polish diver Marcel Korkus set the record for highest-altitude scuba dive at 6,395 meters?",
+        "correct": "Ojos del Salado",
+        "wrong": [
+            "Cotopaxi",
+            "Aconcagua",
+            "Chimborazo"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Mountaineering",
+        "difficulty": "Hard",
+        "prompt": "Which South American volcano hosts the world's highest known archaeological site at 6,739 meters?",
+        "correct": "Llullaillaco",
+        "wrong": [
+            "Huascarán",
+            "Sajama",
+            "Mercedario"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Sailing",
+        "difficulty": "Hard",
+        "prompt": "Who took command of Magellan's expedition after his death and brought the surviving ship Victoria back to Spain in 1522?",
+        "correct": "Juan Sebastián Elcano",
+        "wrong": [
+            "Vasco Núñez de Balboa",
+            "Bartolomeu Dias",
+            "Amerigo Vespucci"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Sailing",
+        "difficulty": "Hard",
+        "prompt": "Which craft skippered by Paul Larsen set the outright 500-meter speed sailing record of 65.45 knots?",
+        "correct": "Vestas Sailrocket 2",
+        "wrong": [
+            "Hydroptère",
+            "Macquarie Innovation",
+            "SP80"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Festivals",
+        "difficulty": "Hard",
+        "prompt": "Which northern Italian town hosts the famous Battle of the Oranges during Carnival?",
+        "correct": "Ivrea",
+        "wrong": [
+            "Viareggio",
+            "Siena",
+            "Verona"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Festivals",
+        "difficulty": "Hard",
+        "prompt": "Which city in the Philippines hosts the annual Ligligan Parul, or Giant Lantern Festival?",
+        "correct": "San Fernando",
+        "wrong": [
+            "Cebu City",
+            "Davao City",
+            "Baguio"
+        ],
+        "source_url": null,
+        "source_license": "original"
+    },
+    {
+        "topic": "Engineering",
+        "difficulty": "Hard",
+        "prompt": "Which river valley in southern France is spanned by the Millau Viaduct, the world's tallest vehicular bridge?",
+        "correct": "River Tarn",
+        "wrong": [
+            "River Rhône",
+            "River Dordogne",
+            "River Loire"
+        ],
         "source_url": null,
         "source_license": "original"
     }
